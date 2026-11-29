@@ -1,16 +1,16 @@
-; Version: 202611290811
+; Version: 202611290924
 ; Title: oisd nsfw
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
-; Entries: 989288
-; Last modified: 2026-11-29T08:11:09+0000
+; Entries: 989606
+; Last modified: 2026-11-29T09:24:30+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1795939201 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1795942801 86400 3600 604800 30
  NS localhost.
 0-0.asia CNAME .
 *.0-0.asia CNAME .
@@ -90,6 +90,10 @@ $TTL 30
 *.0002xxx.com CNAME .
 0003141.xyz CNAME .
 *.0003141.xyz CNAME .
+00034177.xyz CNAME .
+*.00034177.xyz CNAME .
+00034774.xyz CNAME .
+*.00034774.xyz CNAME .
 00035184.xyz CNAME .
 *.00035184.xyz CNAME .
 000354.xyz CNAME .
@@ -642,6 +646,8 @@ $TTL 30
 *.01hrheibei.com CNAME .
 01indianmasala.blogspot.com CNAME .
 *.01indianmasala.blogspot.com CNAME .
+01izmirlitivi.xyz CNAME .
+*.01izmirlitivi.xyz CNAME .
 01jaz1.garden CNAME .
 *.01jaz1.garden CNAME .
 01m7jin9.cyou CNAME .
@@ -714,6 +720,8 @@ $TTL 30
 *.0202018.xyz CNAME .
 0204.net CNAME .
 *.0204.net CNAME .
+0204520.tw CNAME .
+*.0204520.tw CNAME .
 020bw.com.cn CNAME .
 *.020bw.com.cn CNAME .
 020fc888.com CNAME .
@@ -1172,6 +1180,8 @@ $TTL 30
 *.0377jy.com CNAME .
 0377pe.com CNAME .
 *.0377pe.com CNAME .
+0379eca.org CNAME .
+*.0379eca.org CNAME .
 0379mh.cn CNAME .
 *.0379mh.cn CNAME .
 037avhd.com CNAME .
@@ -1234,6 +1244,8 @@ $TTL 30
 *.03hz.cn CNAME .
 03i3q9.garden CNAME .
 *.03i3q9.garden CNAME .
+03mr.com CNAME .
+*.03mr.com CNAME .
 03n81t.garden CNAME .
 *.03n81t.garden CNAME .
 03ny.cn CNAME .
@@ -1596,6 +1608,8 @@ $TTL 30
 *.0564com.com CNAME .
 0564ka.com CNAME .
 *.0564ka.com CNAME .
+0564yilin.com CNAME .
+*.0564yilin.com CNAME .
 0564yk.com CNAME .
 *.0564yk.com CNAME .
 0565dy.cn CNAME .
@@ -1644,6 +1658,8 @@ $TTL 30
 *.0575sss.com CNAME .
 0575xly.com CNAME .
 *.0575xly.com CNAME .
+0575yj.com CNAME .
+*.0575yj.com CNAME .
 0575yun.com CNAME .
 *.0575yun.com CNAME .
 0576dsw.com CNAME .
@@ -2052,6 +2068,8 @@ $TTL 30
 *.0771kd.com CNAME .
 0771sw.com CNAME .
 *.0771sw.com CNAME .
+0771ysga.com CNAME .
+*.0771ysga.com CNAME .
 0771zh.com CNAME .
 *.0771zh.com CNAME .
 0772119.com CNAME .
@@ -3526,6 +3544,8 @@ $TTL 30
 *.0yc.cc CNAME .
 0yee.com CNAME .
 *.0yee.com CNAME .
+0yf7er.garden CNAME .
+*.0yf7er.garden CNAME .
 0yn.cc CNAME .
 *.0yn.cc CNAME .
 0yqbp.com CNAME .
@@ -3560,6 +3580,8 @@ $TTL 30
 *.0zn4wa.cn CNAME .
 0zo.cc CNAME .
 *.0zo.cc CNAME .
+0zry8v.garden CNAME .
+*.0zry8v.garden CNAME .
 0zt.cc CNAME .
 *.0zt.cc CNAME .
 0zt3.com CNAME .
@@ -6866,6 +6888,8 @@ $TTL 30
 *.15ms.cc CNAME .
 15o.xyz CNAME .
 *.15o.xyz CNAME .
+15p3.com CNAME .
+*.15p3.com CNAME .
 15papapa.com CNAME .
 *.15papapa.com CNAME .
 15porn.cc CNAME .
@@ -7560,6 +7584,8 @@ $TTL 30
 *.17fa.top CNAME .
 17fd5.com CNAME .
 *.17fd5.com CNAME .
+17fen35miaoluyinyuanbanow.cn CNAME .
+*.17fen35miaoluyinyuanbanow.cn CNAME .
 17fhk.com CNAME .
 *.17fhk.com CNAME .
 17fuk.com CNAME .
@@ -7672,6 +7698,8 @@ $TTL 30
 *.17porn.blogspot.com CNAME .
 17porn.cc CNAME .
 *.17porn.cc CNAME .
+17porn.top CNAME .
+*.17porn.top CNAME .
 17porn.vip CNAME .
 *.17porn.vip CNAME .
 17qzro.garden CNAME .
@@ -9918,6 +9946,8 @@ $TTL 30
 *.19839999.com CNAME .
 1987sf.com CNAME .
 *.1987sf.com CNAME .
+1988000aa1.shop CNAME .
+*.1988000aa1.shop CNAME .
 1988s.com.cn CNAME .
 *.1988s.com.cn CNAME .
 198aa.com CNAME .
@@ -10046,6 +10076,8 @@ $TTL 30
 *.19md.cc CNAME .
 19millionduel.com CNAME .
 *.19millionduel.com CNAME .
+19n3orn.garden CNAME .
+*.19n3orn.garden CNAME .
 19nitten.com CNAME .
 *.19nitten.com CNAME .
 19porn.blogspot.com CNAME .
@@ -10392,6 +10424,8 @@ $TTL 30
 *.1cy.top CNAME .
 1d0.cc CNAME .
 *.1d0.cc CNAME .
+1d25j1.garden CNAME .
+*.1d25j1.garden CNAME .
 1d2ge.com CNAME .
 *.1d2ge.com CNAME .
 1d57sys.garden CNAME .
@@ -10456,6 +10490,8 @@ $TTL 30
 *.1ed7gg.cn CNAME .
 1eetpb.garden CNAME .
 *.1eetpb.garden CNAME .
+1eh8nz.garden CNAME .
+*.1eh8nz.garden CNAME .
 1eher.com CNAME .
 *.1eher.com CNAME .
 1ejeop.garden CNAME .
@@ -10630,6 +10666,8 @@ $TTL 30
 *.1gun.cn CNAME .
 1gundeboyabadana.com CNAME .
 *.1gundeboyabadana.com CNAME .
+1gutwh.garden CNAME .
+*.1gutwh.garden CNAME .
 1guy1cock.com CNAME .
 *.1guy1cock.com CNAME .
 1guy1jar.net CNAME .
@@ -12296,6 +12334,8 @@ $TTL 30
 *.2013528.com CNAME .
 2013couplechattube.blogspot.com CNAME .
 *.2013couplechattube.blogspot.com CNAME .
+2013oracle.com CNAME .
+*.2013oracle.com CNAME .
 2013porn.blogspot.com CNAME .
 *.2013porn.blogspot.com CNAME .
 2014pornoizle.blogspot.com CNAME .
@@ -12978,6 +13018,8 @@ $TTL 30
 *.219649.com CNAME .
 2196a6c0b5ba.com CNAME .
 *.2196a6c0b5ba.com CNAME .
+219a.com CNAME .
+*.219a.com CNAME .
 219cc.com CNAME .
 *.219cc.com CNAME .
 219ll.com CNAME .
@@ -16536,6 +16578,8 @@ $TTL 30
 *.2idsin.garden CNAME .
 2ie22.asia CNAME .
 *.2ie22.asia CNAME .
+2ii.cc CNAME .
+*.2ii.cc CNAME .
 2ij28u.garden CNAME .
 *.2ij28u.garden CNAME .
 2imzbwcj.cyou CNAME .
@@ -16662,6 +16706,8 @@ $TTL 30
 *.2lamour.net CNAME .
 2lb8pj.garden CNAME .
 *.2lb8pj.garden CNAME .
+2lbi8x.garden CNAME .
+*.2lbi8x.garden CNAME .
 2lcb9q.garden CNAME .
 *.2lcb9q.garden CNAME .
 2lhumour.com CNAME .
@@ -19286,6 +19332,8 @@ $TTL 30
 *.35yf.com CNAME .
 35yiko.xyz CNAME .
 *.35yiko.xyz CNAME .
+35yzf.com CNAME .
+*.35yzf.com CNAME .
 360-hentai.blogspot.com CNAME .
 *.360-hentai.blogspot.com CNAME .
 360-painting.com CNAME .
@@ -19752,6 +19800,8 @@ $TTL 30
 *.36kfg9.garden CNAME .
 36l0o7.garden CNAME .
 *.36l0o7.garden CNAME .
+36lbmh.com CNAME .
+*.36lbmh.com CNAME .
 36li.cn CNAME .
 *.36li.cn CNAME .
 36maoap.com CNAME .
@@ -21730,6 +21780,8 @@ $TTL 30
 *.3juyv1.garden CNAME .
 3k-plastic.com CNAME .
 *.3k-plastic.com CNAME .
+3k0p5z.lol CNAME .
+*.3k0p5z.lol CNAME .
 3k66.top CNAME .
 *.3k66.top CNAME .
 3k7168.garden CNAME .
@@ -22306,6 +22358,8 @@ $TTL 30
 *.3vitalphases.com CNAME .
 3vkyq5.garden CNAME .
 *.3vkyq5.garden CNAME .
+3vrthn.garden CNAME .
+*.3vrthn.garden CNAME .
 3vwn9s.garden CNAME .
 *.3vwn9s.garden CNAME .
 3vzs.com CNAME .
@@ -23668,6 +23722,8 @@ $TTL 30
 *.449ss.com CNAME .
 449yu.com CNAME .
 *.449yu.com CNAME .
+44ankara.top CNAME .
+*.44ankara.top CNAME .
 44bem.com CNAME .
 *.44bem.com CNAME .
 44caoff.com CNAME .
@@ -24168,6 +24224,8 @@ $TTL 30
 *.473pp.com CNAME .
 473qs.com CNAME .
 *.473qs.com CNAME .
+473sy.cn CNAME .
+*.473sy.cn CNAME .
 4747a.com CNAME .
 *.4747a.com CNAME .
 474ii.com CNAME .
@@ -25196,10 +25254,14 @@ $TTL 30
 *.4girlsfingerpaint.org CNAME .
 4gjdilafigrf.com CNAME .
 *.4gjdilafigrf.com CNAME .
+4gjt8r.garden CNAME .
+*.4gjt8r.garden CNAME .
 4greedy.com CNAME .
 *.4greedy.com CNAME .
 4gs8i5.cfd CNAME .
 *.4gs8i5.cfd CNAME .
+4gs8i5.cyou CNAME .
+*.4gs8i5.cyou CNAME .
 4gs8i5.shop CNAME .
 *.4gs8i5.shop CNAME .
 4gtgxckj.sbs CNAME .
@@ -26178,6 +26240,8 @@ $TTL 30
 *.4lk9jq.garden CNAME .
 4lkkrx.garden CNAME .
 *.4lkkrx.garden CNAME .
+4lo7wg2.garden CNAME .
+*.4lo7wg2.garden CNAME .
 4loa.com CNAME .
 *.4loa.com CNAME .
 4love.cc CNAME .
@@ -26192,6 +26256,8 @@ $TTL 30
 *.4lvb7x.garden CNAME .
 4lw7a.cn CNAME .
 *.4lw7a.cn CNAME .
+4lwdeiq.garden CNAME .
+*.4lwdeiq.garden CNAME .
 4lxx.com CNAME .
 *.4lxx.com CNAME .
 4lzu5s.garden CNAME .
@@ -26334,6 +26400,8 @@ $TTL 30
 *.4nfpjgj.top CNAME .
 4ni52.me CNAME .
 *.4ni52.me CNAME .
+4ni52.site CNAME .
+*.4ni52.site CNAME .
 4niceporn.com CNAME .
 *.4niceporn.com CNAME .
 4niceporn.site CNAME .
@@ -26526,6 +26594,8 @@ $TTL 30
 *.4qg.xyz CNAME .
 4qgasea.garden CNAME .
 *.4qgasea.garden CNAME .
+4qhr3v.garden CNAME .
+*.4qhr3v.garden CNAME .
 4qhuv1w.garden CNAME .
 *.4qhuv1w.garden CNAME .
 4qig7v.cfd CNAME .
@@ -26630,6 +26700,8 @@ $TTL 30
 *.4shb6y.garden CNAME .
 4shemaledesires.com CNAME .
 *.4shemaledesires.com CNAME .
+4shgjc.garden CNAME .
+*.4shgjc.garden CNAME .
 4si6ay.garden CNAME .
 *.4si6ay.garden CNAME .
 4siv.com CNAME .
@@ -26954,6 +27026,8 @@ $TTL 30
 *.4yoshlk.cn CNAME .
 4yqh2ipy6.garden CNAME .
 *.4yqh2ipy6.garden CNAME .
+4yr769.garden CNAME .
+*.4yr769.garden CNAME .
 4yuvv0xtz.garden CNAME .
 *.4yuvv0xtz.garden CNAME .
 4z1n6p.garden CNAME .
@@ -27498,6 +27572,8 @@ $TTL 30
 *.51bcsheji.com CNAME .
 51bdsm.com CNAME .
 *.51bdsm.com CNAME .
+51bear.com CNAME .
+*.51bear.com CNAME .
 51beihun.com CNAME .
 *.51beihun.com CNAME .
 51benben.com.cn CNAME .
@@ -28024,6 +28100,8 @@ $TTL 30
 *.51dj28.com CNAME .
 51dj30.com CNAME .
 *.51dj30.com CNAME .
+51djhub.com CNAME .
+*.51djhub.com CNAME .
 51djweb.com CNAME .
 *.51djweb.com CNAME .
 51dman3.cc CNAME .
@@ -28524,6 +28602,8 @@ $TTL 30
 *.51mifan.cn CNAME .
 51mik.com CNAME .
 *.51mik.com CNAME .
+51mizhuan.com CNAME .
+*.51mizhuan.com CNAME .
 51mou.com CNAME .
 *.51mou.com CNAME .
 51mrzx.com CNAME .
@@ -28594,6 +28674,8 @@ $TTL 30
 *.51proxy.cn CNAME .
 51pz.cc CNAME .
 *.51pz.cc CNAME .
+51q8.com CNAME .
+*.51q8.com CNAME .
 51qiacai.com CNAME .
 *.51qiacai.com CNAME .
 51qianheng.com CNAME .
@@ -28616,6 +28698,8 @@ $TTL 30
 *.51qxcta.com CNAME .
 51razs.com CNAME .
 *.51razs.com CNAME .
+51s567.garden CNAME .
+*.51s567.garden CNAME .
 51saozi.cc CNAME .
 *.51saozi.cc CNAME .
 51seaa.com CNAME .
@@ -28832,6 +28916,8 @@ $TTL 30
 *.51wct.com CNAME .
 51wdd006.cn CNAME .
 *.51wdd006.cn CNAME .
+51weal.com CNAME .
+*.51weal.com CNAME .
 51web10.com CNAME .
 *.51web10.com CNAME .
 51web17.com CNAME .
@@ -29378,6 +29464,8 @@ $TTL 30
 *.52d3pp.garden CNAME .
 52days.garden CNAME .
 *.52days.garden CNAME .
+52dir.cn CNAME .
+*.52dir.cn CNAME .
 52dodo.cn CNAME .
 *.52dodo.cn CNAME .
 52duobao.cn CNAME .
@@ -29604,6 +29692,8 @@ $TTL 30
 *.52wjjy.cn CNAME .
 52wot.com CNAME .
 *.52wot.com CNAME .
+52wrj.com CNAME .
+*.52wrj.com CNAME .
 52wuxing.cn CNAME .
 *.52wuxing.cn CNAME .
 52wy.cc CNAME .
@@ -30100,6 +30190,10 @@ $TTL 30
 *.555flx.me CNAME .
 555gv.com CNAME .
 *.555gv.com CNAME .
+555k27.com CNAME .
+*.555k27.com CNAME .
+555kp33.com CNAME .
+*.555kp33.com CNAME .
 555kp4.com CNAME .
 *.555kp4.com CNAME .
 555kp9.com CNAME .
@@ -31354,6 +31448,8 @@ $TTL 30
 *.59sgbs.cc CNAME .
 59tao.com CNAME .
 *.59tao.com CNAME .
+59tg.com CNAME .
+*.59tg.com CNAME .
 59ti.com CNAME .
 *.59ti.com CNAME .
 59vomgr.garden CNAME .
@@ -32968,6 +33064,8 @@ $TTL 30
 *.625189.net CNAME .
 625189.pw CNAME .
 *.625189.pw CNAME .
+625352.com CNAME .
+*.625352.com CNAME .
 625ku.com CNAME .
 *.625ku.com CNAME .
 625ww.com CNAME .
@@ -33562,6 +33660,8 @@ $TTL 30
 *.66111xxx3.com CNAME .
 66111xxx4.com CNAME .
 *.66111xxx4.com CNAME .
+6612112.com CNAME .
+*.6612112.com CNAME .
 6619q.com CNAME .
 *.6619q.com CNAME .
 661i.com CNAME .
@@ -33896,6 +33996,8 @@ $TTL 30
 *.66hub.com CNAME .
 66iia2.garden CNAME .
 *.66iia2.garden CNAME .
+66kkk.vip CNAME .
+*.66kkk.vip CNAME .
 66kv.cc CNAME .
 *.66kv.cc CNAME .
 66l1uw.garden CNAME .
@@ -33940,6 +34042,8 @@ $TTL 30
 *.66q53.com CNAME .
 66q57.com CNAME .
 *.66q57.com CNAME .
+66q89u.garden CNAME .
+*.66q89u.garden CNAME .
 66rrqq.com CNAME .
 *.66rrqq.com CNAME .
 66see.site CNAME .
@@ -35546,6 +35650,8 @@ $TTL 30
 *.6kk4.com CNAME .
 6kke.com CNAME .
 *.6kke.com CNAME .
+6kla.com CNAME .
+*.6kla.com CNAME .
 6km.at CNAME .
 *.6km.at CNAME .
 6know.com CNAME .
@@ -35820,6 +35926,8 @@ $TTL 30
 *.6r52.top CNAME .
 6r6w3j.garden CNAME .
 *.6r6w3j.garden CNAME .
+6r96e1i.garden CNAME .
+*.6r96e1i.garden CNAME .
 6ramr7a.garden CNAME .
 *.6ramr7a.garden CNAME .
 6raum.at CNAME .
@@ -36410,6 +36518,8 @@ $TTL 30
 *.714.net CNAME .
 71405.xyz CNAME .
 *.71405.xyz CNAME .
+7149.com.cn CNAME .
+*.7149.com.cn CNAME .
 7149gg.com CNAME .
 *.7149gg.com CNAME .
 714hs.com CNAME .
@@ -36500,6 +36610,8 @@ $TTL 30
 *.717ya.com CNAME .
 717yu.com CNAME .
 *.717yu.com CNAME .
+7184c9.garden CNAME .
+*.7184c9.garden CNAME .
 7186ve.garden CNAME .
 *.7186ve.garden CNAME .
 718dccxviii.com CNAME .
@@ -37870,6 +37982,8 @@ $TTL 30
 *.777dianwan.com CNAME .
 777erotikchat.com CNAME .
 *.777erotikchat.com CNAME .
+777fz.cc CNAME .
+*.777fz.cc CNAME .
 777girls.com CNAME .
 *.777girls.com CNAME .
 777hub7.lol CNAME .
@@ -38080,6 +38194,8 @@ $TTL 30
 *.781236458-porno.blogspot.com CNAME .
 7816.info CNAME .
 *.7816.info CNAME .
+7817.org CNAME .
+*.7817.org CNAME .
 781dd.com CNAME .
 *.781dd.com CNAME .
 781mall.com CNAME .
@@ -38184,6 +38300,8 @@ $TTL 30
 *.78dafa.com CNAME .
 78de0es7.com CNAME .
 *.78de0es7.com CNAME .
+78ebmy2.garden CNAME .
+*.78ebmy2.garden CNAME .
 78ee.net CNAME .
 *.78ee.net CNAME .
 78gaoaa.com CNAME .
@@ -38314,6 +38432,8 @@ $TTL 30
 *.797xe.com CNAME .
 798339.com CNAME .
 *.798339.com CNAME .
+7988thatlangaytho.tpmm8a.top CNAME .
+*.7988thatlangaytho.tpmm8a.top CNAME .
 798m.com.cn CNAME .
 *.798m.com.cn CNAME .
 798oo.com CNAME .
@@ -38452,6 +38572,8 @@ $TTL 30
 *.7bi.xyz CNAME .
 7bkkk.com CNAME .
 *.7bkkk.com CNAME .
+7blyxg.garden CNAME .
+*.7blyxg.garden CNAME .
 7bo.me CNAME .
 *.7bo.me CNAME .
 7bog1h.garden CNAME .
@@ -39058,6 +39180,8 @@ $TTL 30
 *.7i9azp3o.cyou CNAME .
 7ici.fr.free.fr CNAME .
 *.7ici.fr.free.fr CNAME .
+7ighz2.com CNAME .
+*.7ighz2.com CNAME .
 7ih.cc CNAME .
 *.7ih.cc CNAME .
 7ii.xyz CNAME .
@@ -39342,6 +39466,8 @@ $TTL 30
 *.7pp.xyz CNAME .
 7pqw3m.garden CNAME .
 *.7pqw3m.garden CNAME .
+7pz4tq.garden CNAME .
+*.7pz4tq.garden CNAME .
 7pz55.com CNAME .
 *.7pz55.com CNAME .
 7pz61.com CNAME .
@@ -39402,6 +39528,8 @@ $TTL 30
 *.7rqzsa.garden CNAME .
 7rr.xyz CNAME .
 *.7rr.xyz CNAME .
+7rr6.com CNAME .
+*.7rr6.com CNAME .
 7rrf.com CNAME .
 *.7rrf.com CNAME .
 7rs0nd.garden CNAME .
@@ -39672,6 +39800,8 @@ $TTL 30
 *.7wk3y2iu.cyou CNAME .
 7wr4l0n.garden CNAME .
 *.7wr4l0n.garden CNAME .
+7wubjr.garden CNAME .
+*.7wubjr.garden CNAME .
 7ww.xyz CNAME .
 *.7ww.xyz CNAME .
 7wwtv.com CNAME .
@@ -39816,6 +39946,8 @@ $TTL 30
 *.7zq.xyz CNAME .
 7zsoft.com CNAME .
 *.7zsoft.com CNAME .
+7zvvj1zbi.garden CNAME .
+*.7zvvj1zbi.garden CNAME .
 7zxm.com CNAME .
 *.7zxm.com CNAME .
 7zy.xyz CNAME .
@@ -41116,6 +41248,8 @@ $TTL 30
 *.866nu.com CNAME .
 866oo.com CNAME .
 *.866oo.com CNAME .
+866tl.com CNAME .
+*.866tl.com CNAME .
 866xxx.com CNAME .
 *.866xxx.com CNAME .
 867121.com CNAME .
@@ -41494,6 +41628,8 @@ $TTL 30
 *.880607.com CNAME .
 880881.xyz CNAME .
 *.880881.xyz CNAME .
+880home.com CNAME .
+*.880home.com CNAME .
 880ok.cn CNAME .
 *.880ok.cn CNAME .
 880oo.com CNAME .
@@ -42170,6 +42306,8 @@ $TTL 30
 *.891uu.com CNAME .
 891xxxx.cc CNAME .
 *.891xxxx.cc CNAME .
+891xxxxx.cc CNAME .
+*.891xxxxx.cc CNAME .
 891yy.com CNAME .
 *.891yy.com CNAME .
 8926av.com CNAME .
@@ -43168,6 +43306,8 @@ $TTL 30
 *.8vwhym-vn.garden CNAME .
 8w1ip.cc CNAME .
 *.8w1ip.cc CNAME .
+8w1q2h.garden CNAME .
+*.8w1q2h.garden CNAME .
 8w6.xyz CNAME .
 *.8w6.xyz CNAME .
 8w9.xyz CNAME .
@@ -43418,6 +43558,8 @@ $TTL 30
 *.8z-example-keyword-2-ol.blogspot.com CNAME .
 8z0.cc CNAME .
 *.8z0.cc CNAME .
+8z2xi49.garden CNAME .
+*.8z2xi49.garden CNAME .
 8z58.top CNAME .
 *.8z58.top CNAME .
 8z5h.com CNAME .
@@ -43592,6 +43734,8 @@ $TTL 30
 *.909qp111.com CNAME .
 909sp.cn CNAME .
 *.909sp.cn CNAME .
+909th.com CNAME .
+*.909th.com CNAME .
 909ww.com CNAME .
 *.909ww.com CNAME .
 90avkk.com CNAME .
@@ -43898,6 +44042,8 @@ $TTL 30
 *.911gua1.com CNAME .
 911gua2.com CNAME .
 *.911gua2.com CNAME .
+911gugub.asia CNAME .
+*.911gugub.asia CNAME .
 911hl10.com CNAME .
 *.911hl10.com CNAME .
 911hl4.com CNAME .
@@ -45138,6 +45284,8 @@ $TTL 30
 *.91mianfeivideo.net CNAME .
 91mianfeivod.com CNAME .
 *.91mianfeivod.com CNAME .
+91mianfeiwangzhanw7.cn CNAME .
+*.91mianfeiwangzhanw7.cn CNAME .
 91miaohua.com CNAME .
 *.91miaohua.com CNAME .
 91mitao.cc CNAME .
@@ -45910,6 +46058,8 @@ $TTL 30
 *.91porna.app CNAME .
 91porna.biz CNAME .
 *.91porna.biz CNAME .
+91porna.click CNAME .
+*.91porna.click CNAME .
 91porna.com CNAME .
 *.91porna.com CNAME .
 91porna.io CNAME .
@@ -46600,6 +46750,8 @@ $TTL 30
 *.91she60.xyz CNAME .
 91shen.cc CNAME .
 *.91shen.cc CNAME .
+91shipin.top CNAME .
+*.91shipin.top CNAME .
 91shipin1.com CNAME .
 *.91shipin1.com CNAME .
 91shipin2.com CNAME .
@@ -46800,6 +46952,8 @@ $TTL 30
 *.91torture.com CNAME .
 91toupai.cc CNAME .
 *.91toupai.cc CNAME .
+91toupai.top CNAME .
+*.91toupai.top CNAME .
 91tube.mobi CNAME .
 *.91tube.mobi CNAME .
 91tv.ai CNAME .
@@ -47126,6 +47280,8 @@ $TTL 30
 *.91xiaojie.club CNAME .
 91xiaojiejie.xyz CNAME .
 *.91xiaojiejie.xyz CNAME .
+91xiaoluoli.top CNAME .
+*.91xiaoluoli.top CNAME .
 91xinda.com CNAME .
 *.91xinda.com CNAME .
 91xingse.com CNAME .
@@ -47728,6 +47884,8 @@ $TTL 30
 *.948qq.com CNAME .
 948uu.com CNAME .
 *.948uu.com CNAME .
+9493s3.cc CNAME .
+*.9493s3.cc CNAME .
 9499dy.com CNAME .
 *.9499dy.com CNAME .
 949gg.com CNAME .
@@ -48142,6 +48300,8 @@ $TTL 30
 *.968ss.com CNAME .
 969129.com CNAME .
 *.969129.com CNAME .
+969720.xyz CNAME .
+*.969720.xyz CNAME .
 969a.cc CNAME .
 *.969a.cc CNAME .
 969bobfm.com CNAME .
@@ -48290,6 +48450,8 @@ $TTL 30
 *.977ll.com CNAME .
 977oo.com CNAME .
 *.977oo.com CNAME .
+978879.com CNAME .
+*.978879.com CNAME .
 978b.com CNAME .
 *.978b.com CNAME .
 978o.top CNAME .
@@ -48408,6 +48570,8 @@ $TTL 30
 *.98135.com.cn CNAME .
 98141.blogspot.com CNAME .
 *.98141.blogspot.com CNAME .
+98167.wang CNAME .
+*.98167.wang CNAME .
 981gg.com CNAME .
 *.981gg.com CNAME .
 981mm.com CNAME .
@@ -48490,6 +48654,8 @@ $TTL 30
 *.987xxx.com CNAME .
 988486.com CNAME .
 *.988486.com CNAME .
+988595.com CNAME .
+*.988595.com CNAME .
 98888886.com CNAME .
 *.98888886.com CNAME .
 988abc.vip CNAME .
@@ -48538,6 +48704,8 @@ $TTL 30
 *.98jt.com CNAME .
 98kan.vip CNAME .
 *.98kan.vip CNAME .
+98l1fd.cfd CNAME .
+*.98l1fd.cfd CNAME .
 98l1fd.cyou CNAME .
 *.98l1fd.cyou CNAME .
 98l1fd.shop CNAME .
@@ -48562,6 +48730,8 @@ $TTL 30
 *.98provence.com CNAME .
 98seht.com CNAME .
 *.98seht.com CNAME .
+98sht.org CNAME .
+*.98sht.org CNAME .
 98ta.cc CNAME .
 *.98ta.cc CNAME .
 98tagn.life CNAME .
@@ -48830,6 +49000,8 @@ $TTL 30
 *.999cheng.com CNAME .
 999cjg.com CNAME .
 *.999cjg.com CNAME .
+999fz.cc CNAME .
+*.999fz.cc CNAME .
 999hentai.com CNAME .
 *.999hentai.com CNAME .
 999hentai.to CNAME .
@@ -49058,6 +49230,8 @@ $TTL 30
 *.99kk.co CNAME .
 99kuxue.com CNAME .
 *.99kuxue.com CNAME .
+99kw.cn CNAME .
+*.99kw.cn CNAME .
 99livesex.com CNAME .
 *.99livesex.com CNAME .
 99ll2.com CNAME .
@@ -49574,6 +49748,8 @@ $TTL 30
 *.9gifm5.cyou CNAME .
 9gifm5.shop CNAME .
 *.9gifm5.shop CNAME .
+9gobkxm59.garden CNAME .
+*.9gobkxm59.garden CNAME .
 9gqm6t.garden CNAME .
 *.9gqm6t.garden CNAME .
 9gqq.cn CNAME .
@@ -49988,6 +50164,8 @@ $TTL 30
 *.9q2bo7.garden CNAME .
 9q2ht.com CNAME .
 *.9q2ht.com CNAME .
+9qayjb7mr.garden CNAME .
+*.9qayjb7mr.garden CNAME .
 9qb0p.asia CNAME .
 *.9qb0p.asia CNAME .
 9qee.com CNAME .
@@ -50000,6 +50178,8 @@ $TTL 30
 *.9qml.com CNAME .
 9qms3b.garden CNAME .
 *.9qms3b.garden CNAME .
+9qph76.garden CNAME .
+*.9qph76.garden CNAME .
 9qq.xyz CNAME .
 *.9qq.xyz CNAME .
 9qqq.cc CNAME .
@@ -50008,6 +50188,8 @@ $TTL 30
 *.9qub.com CNAME .
 9qusesewan.com CNAME .
 *.9qusesewan.com CNAME .
+9qy6ju.garden CNAME .
+*.9qy6ju.garden CNAME .
 9r1.xyz CNAME .
 *.9r1.xyz CNAME .
 9r1g.com CNAME .
@@ -50122,6 +50304,8 @@ $TTL 30
 *.9tbnl0.garden CNAME .
 9tcir6a.top CNAME .
 *.9tcir6a.top CNAME .
+9tddb.pro CNAME .
+*.9tddb.pro CNAME .
 9teen.net CNAME .
 *.9teen.net CNAME .
 9tesye.cyou CNAME .
@@ -50272,6 +50456,8 @@ $TTL 30
 *.9xbook.top CNAME .
 9xbuddy.io CNAME .
 *.9xbuddy.io CNAME .
+9xfbu6.garden CNAME .
+*.9xfbu6.garden CNAME .
 9xflix.gift CNAME .
 *.9xflix.gift CNAME .
 9xh.top CNAME .
@@ -50292,6 +50478,8 @@ $TTL 30
 *.9xkj.com CNAME .
 9xll.com CNAME .
 *.9xll.com CNAME .
+9xmovie.broker CNAME .
+*.9xmovie.broker CNAME .
 9xmovie.capital CNAME .
 *.9xmovie.capital CNAME .
 9xmovie.cc CNAME .
@@ -51072,6 +51260,8 @@ a684.cn CNAME .
 *.a684.cn CNAME .
 a6amzhsaw.xyz CNAME .
 *.a6amzhsaw.xyz CNAME .
+a6dltgf.garden CNAME .
+*.a6dltgf.garden CNAME .
 a6fb4u.garden CNAME .
 *.a6fb4u.garden CNAME .
 a6j8.com CNAME .
@@ -51212,6 +51402,8 @@ a9513rw.garden CNAME .
 *.a9513rw.garden CNAME .
 a988.com CNAME .
 *.a988.com CNAME .
+a9896.cn CNAME .
+*.a9896.cn CNAME .
 a99e.com CNAME .
 *.a99e.com CNAME .
 a9a.org CNAME .
@@ -51662,6 +51854,8 @@ aaa115.cn CNAME .
 *.aaa115.cn CNAME .
 aaa115.lol CNAME .
 *.aaa115.lol CNAME .
+aaa12.cc CNAME .
+*.aaa12.cc CNAME .
 aaa12312.com CNAME .
 *.aaa12312.com CNAME .
 aaa13.cc CNAME .
@@ -52688,6 +52882,8 @@ abcam.tv CNAME .
 *.abcam.tv CNAME .
 abcbangs.com CNAME .
 *.abcbangs.com CNAME .
+abcbbd.cn CNAME .
+*.abcbbd.cn CNAME .
 abcd111.xyz CNAME .
 *.abcd111.xyz CNAME .
 abcd123y.blogspot.com CNAME .
@@ -53414,6 +53610,12 @@ above99.com CNAME .
 *.above99.com CNAME .
 abovea0abstract.cn CNAME .
 *.abovea0abstract.cn CNAME .
+abovea0achieve.cn CNAME .
+*.abovea0achieve.cn CNAME .
+abovea0act.cn CNAME .
+*.abovea0act.cn CNAME .
+abovea0affiliate.cn CNAME .
+*.abovea0affiliate.cn CNAME .
 abovea0agree.cn CNAME .
 *.abovea0agree.cn CNAME .
 abovea0answer.cn CNAME .
@@ -53756,6 +53958,8 @@ abutube.com CNAME .
 *.abutube.com CNAME .
 abuvqiqj.cc CNAME .
 *.abuvqiqj.cc CNAME .
+abuys.net CNAME .
+*.abuys.net CNAME .
 abuyun.com.cn CNAME .
 *.abuyun.com.cn CNAME .
 abvacuum.com CNAME .
@@ -56378,6 +56582,8 @@ aceefs.in CNAME .
 *.aceefs.in CNAME .
 aceempiretrades.com CNAME .
 *.aceempiretrades.com CNAME .
+aceescortssheffield.co.uk CNAME .
+*.aceescortssheffield.co.uk CNAME .
 acegamers.info CNAME .
 *.acegamers.info CNAME .
 acehbokepjav.blogspot.com CNAME .
@@ -56514,6 +56720,8 @@ acg18.net CNAME .
 *.acg18.net CNAME .
 acg3cs.garden CNAME .
 *.acg3cs.garden CNAME .
+acg51.cc CNAME .
+*.acg51.cc CNAME .
 acgbox.link CNAME .
 *.acgbox.link CNAME .
 acgbuster.club CNAME .
@@ -56600,6 +56808,8 @@ acgsu6500.xyz CNAME .
 *.acgsu6500.xyz CNAME .
 acgtribe.com CNAME .
 *.acgtribe.com CNAME .
+acgtubao.com CNAME .
+*.acgtubao.com CNAME .
 acgvip.cc CNAME .
 *.acgvip.cc CNAME .
 acgw.one CNAME .
@@ -56624,6 +56834,8 @@ acgyxs.vip CNAME .
 *.acgyxs.vip CNAME .
 acgyyds.cc CNAME .
 *.acgyyds.cc CNAME .
+acgyyg.cc CNAME .
+*.acgyyg.cc CNAME .
 acgyyg.ru CNAME .
 *.acgyyg.ru CNAME .
 acgzhan.com CNAME .
@@ -57004,8 +57216,6 @@ actcircle.com CNAME .
 *.actcircle.com CNAME .
 acteccom.com.cn CNAME .
 *.acteccom.com.cn CNAME .
-acteurcake.com CNAME .
-*.acteurcake.com CNAME .
 acteursporno.fr CNAME .
 *.acteursporno.fr CNAME .
 actfaqs.com CNAME .
@@ -57674,10 +57884,14 @@ adanaescort01.net CNAME .
 *.adanaescort01.net CNAME .
 adanaescort1002.xyz CNAME .
 *.adanaescort1002.xyz CNAME .
+adanaescort201.xyz CNAME .
+*.adanaescort201.xyz CNAME .
 adanaescort202.xyz CNAME .
 *.adanaescort202.xyz CNAME .
 adanaescortaleyna.com CNAME .
 *.adanaescortaleyna.com CNAME .
+adanaescortbayan.asia CNAME .
+*.adanaescortbayan.asia CNAME .
 adanaescortbayanlar.org CNAME .
 *.adanaescortbayanlar.org CNAME .
 adanaescortbu.info CNAME .
@@ -60826,6 +61040,8 @@ adult.keeper.tokyo CNAME .
 *.adult.keeper.tokyo CNAME .
 adult.kristof-kamin.de CNAME .
 *.adult.kristof-kamin.de CNAME .
+adult.languagedisorder.cn CNAME .
+*.adult.languagedisorder.cn CNAME .
 adult.lepslair.com CNAME .
 *.adult.lepslair.com CNAME .
 adult.lexapink.de CNAME .
@@ -61784,6 +62000,8 @@ adultcamzlive.com CNAME .
 *.adultcamzlive.com CNAME .
 adultcamzlive.livejournal.com CNAME .
 *.adultcamzlive.livejournal.com CNAME .
+adultcanvas.com CNAME .
+*.adultcanvas.com CNAME .
 adultcaretoys.com CNAME .
 *.adultcaretoys.com CNAME .
 adultcartoon.com CNAME .
@@ -68808,6 +69026,8 @@ advnet.xyz CNAME .
 *.advnet.xyz CNAME .
 advnsex.blogspot.com CNAME .
 *.advnsex.blogspot.com CNAME .
+advocatenai.online CNAME .
+*.advocatenai.online CNAME .
 advocla.com CNAME .
 *.advocla.com CNAME .
 advokati-bg.com CNAME .
@@ -68822,6 +69042,8 @@ adwszbx.cn CNAME .
 *.adwszbx.cn CNAME .
 adx2tl.garden CNAME .
 *.adx2tl.garden CNAME .
+adxafix.cn CNAME .
+*.adxafix.cn CNAME .
 adxbnkjtw.garden CNAME .
 *.adxbnkjtw.garden CNAME .
 adxpartner.com CNAME .
@@ -68850,6 +69072,8 @@ adzhp.net CNAME .
 *.adzhp.net CNAME .
 adzhp.xyz CNAME .
 *.adzhp.xyz CNAME .
+adztxt.com CNAME .
+*.adztxt.com CNAME .
 ae-amazingchallenge.blogspot.com CNAME .
 *.ae-amazingchallenge.blogspot.com CNAME .
 ae-tj.com CNAME .
@@ -69088,6 +69312,8 @@ aesthetic-feet.com CNAME .
 *.aesthetic-feet.com CNAME .
 aestheticallyhannah-sextape.pages.dev CNAME .
 *.aestheticallyhannah-sextape.pages.dev CNAME .
+aestheticplasticsurgeonistanbul.xyz CNAME .
+*.aestheticplasticsurgeonistanbul.xyz CNAME .
 aet081.sbs CNAME .
 *.aet081.sbs CNAME .
 aeta.cc CNAME .
@@ -69098,6 +69324,8 @@ aethy.com CNAME .
 *.aethy.com CNAME .
 aeticle.com CNAME .
 *.aeticle.com CNAME .
+aetnaam.net CNAME .
+*.aetnaam.net CNAME .
 aetvg5l.garden CNAME .
 *.aetvg5l.garden CNAME .
 aeupt.com CNAME .
@@ -69482,6 +69710,8 @@ afoyle.org.cn CNAME .
 *.afoyle.org.cn CNAME .
 afozf2.garden CNAME .
 *.afozf2.garden CNAME .
+afpaa.cn CNAME .
+*.afpaa.cn CNAME .
 afph82.blogspot.com CNAME .
 *.afph82.blogspot.com CNAME .
 afporno.lol CNAME .
@@ -69950,6 +70180,8 @@ afyonkarahisarescortgo.com CNAME .
 *.afyonkarahisarescortgo.com CNAME .
 afyonkarahisarescorts.com CNAME .
 *.afyonkarahisarescorts.com CNAME .
+afyonkarahisargayrimenkul.com CNAME .
+*.afyonkarahisargayrimenkul.com CNAME .
 afyonkozmetik.com CNAME .
 *.afyonkozmetik.com CNAME .
 afyonmasajsalonuilani.com CNAME .
@@ -70144,6 +70376,8 @@ ageandbeauty.com CNAME .
 *.ageandbeauty.com CNAME .
 ageannettebening.blogspot.com CNAME .
 *.ageannettebening.blogspot.com CNAME .
+agearo.com CNAME .
+*.agearo.com CNAME .
 agebabe.com CNAME .
 *.agebabe.com CNAME .
 aged-freeporn.com CNAME .
@@ -70178,6 +70412,8 @@ agedmaturesex.com CNAME .
 *.agedmaturesex.com CNAME .
 agedmax.com CNAME .
 *.agedmax.com CNAME .
+agedmmax.com CNAME .
+*.agedmmax.com CNAME .
 agedmommy.com CNAME .
 *.agedmommy.com CNAME .
 agedmomporn.com CNAME .
@@ -70194,6 +70430,10 @@ agedwomenpics.com CNAME .
 *.agedwomenpics.com CNAME .
 ageeyf.cn CNAME .
 *.ageeyf.cn CNAME .
+agefansdm.com CNAME .
+*.agefansdm.com CNAME .
+agefanss.com CNAME .
+*.agefanss.com CNAME .
 agegapporn.com CNAME .
 *.agegapporn.com CNAME .
 agegeku.blogspot.com CNAME .
@@ -70346,6 +70586,8 @@ ageratum.free.fr CNAME .
 *.ageratum.free.fr CNAME .
 ageticket.com CNAME .
 *.ageticket.com CNAME .
+agetoon.cc CNAME .
+*.agetoon.cc CNAME .
 agfdf2rtf42.blogspot.com CNAME .
 *.agfdf2rtf42.blogspot.com CNAME .
 agfmc.com CNAME .
@@ -70454,6 +70696,8 @@ agma.lol CNAME .
 *.agma.lol CNAME .
 agmhw.com CNAME .
 *.agmhw.com CNAME .
+agmjuo.garden CNAME .
+*.agmjuo.garden CNAME .
 agmonk.com CNAME .
 *.agmonk.com CNAME .
 agn129.sbs CNAME .
@@ -70636,6 +70880,8 @@ agsdr43.garden CNAME .
 *.agsdr43.garden CNAME .
 agsexs.sbs CNAME .
 *.agsexs.sbs CNAME .
+agssfj.com CNAME .
+*.agssfj.com CNAME .
 agt-kaiyun.com CNAME .
 *.agt-kaiyun.com CNAME .
 agtahvf.cn CNAME .
@@ -72004,6 +72250,8 @@ aibozhu.com CNAME .
 *.aibozhu.com CNAME .
 aibozy.site CNAME .
 *.aibozy.site CNAME .
+aibung.net CNAME .
+*.aibung.net CNAME .
 aicaiclub.com CNAME .
 *.aicaiclub.com CNAME .
 aicaji.com CNAME .
@@ -72184,6 +72432,8 @@ aidramaporno.com CNAME .
 *.aidramaporno.com CNAME .
 aidramasex.com CNAME .
 *.aidramasex.com CNAME .
+aidramasexscenes.com CNAME .
+*.aidramasexscenes.com CNAME .
 aidramaxxx.com CNAME .
 *.aidramaxxx.com CNAME .
 aidreamlesbian.com CNAME .
@@ -72246,6 +72496,8 @@ aifcjd.org.cn CNAME .
 *.aifcjd.org.cn CNAME .
 aifeetpornpro.com CNAME .
 *.aifeetpornpro.com CNAME .
+aifeiwangluo.com CNAME .
+*.aifeiwangluo.com CNAME .
 aifeixxxssasd-a-bip.pages.dev CNAME .
 *.aifeixxxssasd-a-bip.pages.dev CNAME .
 aifeiyi.com.cn CNAME .
@@ -72322,6 +72574,8 @@ aigeneratedporn.net.ai-big-tits.org CNAME .
 *.aigeneratedporn.net.ai-big-tits.org CNAME .
 aigeneratedporn.vip CNAME .
 *.aigeneratedporn.vip CNAME .
+aigeneratedporncomic.com CNAME .
+*.aigeneratedporncomic.com CNAME .
 aigeneratedporncomics.com CNAME .
 *.aigeneratedporncomics.com CNAME .
 aigeneratedporngifs.com CNAME .
@@ -72342,6 +72596,8 @@ aigeneratorporn.link CNAME .
 *.aigeneratorporn.link CNAME .
 aigeneratorsporn.com CNAME .
 *.aigeneratorsporn.com CNAME .
+aigenpornasian.com CNAME .
+*.aigenpornasian.com CNAME .
 aigenratedporn.com CNAME .
 *.aigenratedporn.com CNAME .
 aigf.live CNAME .
@@ -72462,6 +72718,8 @@ aihongqi.com CNAME .
 *.aihongqi.com CNAME .
 aihougong.xyz CNAME .
 *.aihougong.xyz CNAME .
+aihsm.cn CNAME .
+*.aihsm.cn CNAME .
 aihuangdou.com CNAME .
 *.aihuangdou.com CNAME .
 aihuangdou.net CNAME .
@@ -72484,6 +72742,8 @@ aiincestporn.com CNAME .
 *.aiincestporn.com CNAME .
 aiinteractiveporn.com CNAME .
 *.aiinteractiveporn.com CNAME .
+aiistanbul.solutions CNAME .
+*.aiistanbul.solutions CNAME .
 aij-av.com CNAME .
 *.aij-av.com CNAME .
 aijav.jp CNAME .
@@ -72514,6 +72774,8 @@ aijinmonogatari.com CNAME .
 *.aijinmonogatari.com CNAME .
 aijiuhuan.com CNAME .
 *.aijiuhuan.com CNAME .
+aijoipornpro.com CNAME .
+*.aijoipornpro.com CNAME .
 aijucpa.cn CNAME .
 *.aijucpa.cn CNAME .
 aik248.sbs CNAME .
@@ -72528,6 +72790,8 @@ aikaiwy.com CNAME .
 *.aikaiwy.com CNAME .
 aikan5.xyz CNAME .
 *.aikan5.xyz CNAME .
+aikanjqr.cn CNAME .
+*.aikanjqr.cn CNAME .
 aikanoporn.com CNAME .
 *.aikanoporn.com CNAME .
 aikanpian10.cfd CNAME .
@@ -72758,6 +73022,8 @@ ainews.xxx CNAME .
 *.ainews.xxx CNAME .
 aingenio.com CNAME .
 *.aingenio.com CNAME .
+aingxxx.fnos.net CNAME .
+*.aingxxx.fnos.net CNAME .
 aini520.cn CNAME .
 *.aini520.cn CNAME .
 ainiduck.cn CNAME .
@@ -72870,6 +73136,8 @@ aipihome.com CNAME .
 *.aipihome.com CNAME .
 aipincaihuiying.org.cn CNAME .
 *.aipincaihuiying.org.cn CNAME .
+aipingyu.cc CNAME .
+*.aipingyu.cc CNAME .
 aipleasure.net CNAME .
 *.aipleasure.net CNAME .
 aipo9.space CNAME .
@@ -73092,8 +73360,12 @@ aiporncn.com CNAME .
 *.aiporncn.com CNAME .
 aiporncollection.top CNAME .
 *.aiporncollection.top CNAME .
+aiporncompilation.com CNAME .
+*.aiporncompilation.com CNAME .
 aiporncreate.com CNAME .
 *.aiporncreate.com CNAME .
+aiporncreation.com CNAME .
+*.aiporncreation.com CNAME .
 aiporncumshot.com CNAME .
 *.aiporncumshot.com CNAME .
 aiporncyborg.com CNAME .
@@ -73104,6 +73376,8 @@ aiporndex.com CNAME .
 *.aiporndex.com CNAME .
 aiporndirectory.top CNAME .
 *.aiporndirectory.top CNAME .
+aiporndoggystyle.com CNAME .
+*.aiporndoggystyle.com CNAME .
 aiporndrama.tv CNAME .
 *.aiporndrama.tv CNAME .
 aiporndude.com CNAME .
@@ -73362,8 +73636,12 @@ aipornsearchengine.com CNAME .
 *.aipornsearchengine.com CNAME .
 aipornsearchtool.com CNAME .
 *.aipornsearchtool.com CNAME .
+aipornseries.club CNAME .
+*.aipornseries.club CNAME .
 aipornseries.com CNAME .
 *.aipornseries.com CNAME .
+aipornseries.ink CNAME .
+*.aipornseries.ink CNAME .
 aipornseries.online CNAME .
 *.aipornseries.online CNAME .
 aipornseries.tv CNAME .
@@ -73426,6 +73704,8 @@ aipornvideo-generator.com CNAME .
 *.aipornvideo-generator.com CNAME .
 aipornvideo.fun CNAME .
 *.aipornvideo.fun CNAME .
+aipornvideofinder.com CNAME .
+*.aipornvideofinder.com CNAME .
 aipornvideogenerator.com CNAME .
 *.aipornvideogenerator.com CNAME .
 aipornvideogenerator.pages.dev CNAME .
@@ -73440,6 +73720,8 @@ aipornvideos.show CNAME .
 *.aipornvideos.show CNAME .
 aipornvideosgenerator.com CNAME .
 *.aipornvideosgenerator.com CNAME .
+aipornvideosite.com CNAME .
+*.aipornvideosite.com CNAME .
 aipornvideospro.com CNAME .
 *.aipornvideospro.com CNAME .
 aipornvideotube.com CNAME .
@@ -73710,6 +73992,8 @@ airtightxxx.com CNAME .
 *.airtightxxx.com CNAME .
 airtimechicks.com CNAME .
 *.airtimechicks.com CNAME .
+airtimefi.info CNAME .
+*.airtimefi.info CNAME .
 airtrainingcorps.info CNAME .
 *.airtrainingcorps.info CNAME .
 airudytedom.blogspot.com CNAME .
@@ -74132,6 +74416,8 @@ aitranspornpro.com CNAME .
 *.aitranspornpro.com CNAME .
 aitranssexchat.bond CNAME .
 *.aitranssexchat.bond CNAME .
+aitruthgpt.com.cn CNAME .
+*.aitruthgpt.com.cn CNAME .
 aitrv.com CNAME .
 *.aitrv.com CNAME .
 aitube.xxx CNAME .
@@ -74166,6 +74452,8 @@ aivideoporngenerator.com CNAME .
 *.aivideoporngenerator.com CNAME .
 aivideostyle.com CNAME .
 *.aivideostyle.com CNAME .
+aivip.cc CNAME .
+*.aivip.cc CNAME .
 aivonix.top CNAME .
 *.aivonix.top CNAME .
 aivrfetish.com CNAME .
@@ -74228,6 +74516,8 @@ aixiejia.top CNAME .
 *.aixiejia.top CNAME .
 aixiewenhua.cn CNAME .
 *.aixiewenhua.cn CNAME .
+aixinhehu.com CNAME .
+*.aixinhehu.com CNAME .
 aixinhunlian.cn CNAME .
 *.aixinhunlian.cn CNAME .
 aixinyichu.org CNAME .
@@ -74330,6 +74620,8 @@ aiyouwu9.top CNAME .
 *.aiyouwu9.top CNAME .
 aiyuen-porn.pages.dev CNAME .
 *.aiyuen-porn.pages.dev CNAME .
+aiyueyujia.com CNAME .
+*.aiyueyujia.com CNAME .
 aiyuti.com CNAME .
 *.aiyuti.com CNAME .
 aiz649.sbs CNAME .
@@ -74350,6 +74642,8 @@ aizcfd.com CNAME .
 *.aizcfd.com CNAME .
 aizemin.cn CNAME .
 *.aizemin.cn CNAME .
+aizhenmei.net CNAME .
+*.aizhenmei.net CNAME .
 aizhifei.cn CNAME .
 *.aizhifei.cn CNAME .
 aizjy.com CNAME .
@@ -74856,6 +75150,8 @@ aki-h.com CNAME .
 *.aki-h.com CNAME .
 aki3ml.garden CNAME .
 *.aki3ml.garden CNAME .
+akianime.cc CNAME .
+*.akianime.cc CNAME .
 akiarato.blogspot.com CNAME .
 *.akiarato.blogspot.com CNAME .
 akiba-k.com CNAME .
@@ -74910,6 +75206,8 @@ akisgrup.online CNAME .
 *.akisgrup.online CNAME .
 akissforgabriela.com CNAME .
 *.akissforgabriela.com CNAME .
+akistanbul.info CNAME .
+*.akistanbul.info CNAME .
 akitemtudo.blogspot.com CNAME .
 *.akitemtudo.blogspot.com CNAME .
 akitube-blog.com CNAME .
@@ -75032,6 +75330,8 @@ aksaraycemsurucukursu.com CNAME .
 *.aksaraycemsurucukursu.com CNAME .
 aksaraydovmesilme.com CNAME .
 *.aksaraydovmesilme.com CNAME .
+aksarayescort.biz CNAME .
+*.aksarayescort.biz CNAME .
 aksarayescort.cfd CNAME .
 *.aksarayescort.cfd CNAME .
 aksarayescortg.xyz CNAME .
@@ -75046,6 +75346,8 @@ aksarayescorto.com CNAME .
 *.aksarayescorto.com CNAME .
 aksarayescorts.com CNAME .
 *.aksarayescorts.com CNAME .
+aksarayescortum.site CNAME .
+*.aksarayescortum.site CNAME .
 aksarayevdebakim.com CNAME .
 *.aksarayevdebakim.com CNAME .
 aksaraygozlemevi.com CNAME .
@@ -75314,6 +75616,8 @@ alaniadawes.com CNAME .
 *.alaniadawes.com CNAME .
 alanisperuanasexy.blogspot.com CNAME .
 *.alanisperuanasexy.blogspot.com CNAME .
+alankaranabyadi.link CNAME .
+*.alankaranabyadi.link CNAME .
 alannahmiles.com CNAME .
 *.alannahmiles.com CNAME .
 alannamusic.com CNAME .
@@ -75324,6 +75628,8 @@ alanpbrache.com CNAME .
 *.alanpbrache.com CNAME .
 alanporn.com CNAME .
 *.alanporn.com CNAME .
+alanqi.cn CNAME .
+*.alanqi.cn CNAME .
 alansu.top CNAME .
 *.alansu.top CNAME .
 alanya.one CNAME .
@@ -75756,6 +76062,8 @@ alemiarojasxxx.pages.dev CNAME .
 *.alemiarojasxxx.pages.dev CNAME .
 alemizmir.com CNAME .
 *.alemizmir.com CNAME .
+alemizmirescorto.xyz CNAME .
+*.alemizmirescorto.xyz CNAME .
 alenacroft.com CNAME .
 *.alenacroft.com CNAME .
 alenacroft.net CNAME .
@@ -75908,6 +76216,8 @@ alexamodel.com CNAME .
 *.alexamodel.com CNAME .
 alexamusic.net CNAME .
 *.alexamusic.net CNAME .
+alexandani.com CNAME .
+*.alexandani.com CNAME .
 alexander-the-gay.blogspot.com CNAME .
 *.alexander-the-gay.blogspot.com CNAME .
 alexanderbrothersextorted.com CNAME .
@@ -76310,6 +76620,8 @@ algotradx.com CNAME .
 *.algotradx.com CNAME .
 alh003.com CNAME .
 *.alh003.com CNAME .
+alhajama.com CNAME .
+*.alhajama.com CNAME .
 alhnm.com CNAME .
 *.alhnm.com CNAME .
 alhotmovies.blogspot.com CNAME .
@@ -78056,6 +78368,8 @@ allie18xxx.com CNAME .
 *.allie18xxx.com CNAME .
 alliedmetalscrap.com CNAME .
 *.alliedmetalscrap.com CNAME .
+alliedrongda.com CNAME .
+*.alliedrongda.com CNAME .
 alliedtops.com CNAME .
 *.alliedtops.com CNAME .
 allieeveknox.com CNAME .
@@ -78178,6 +78492,8 @@ alljavhd.blogspot.com CNAME .
 *.alljavhd.blogspot.com CNAME .
 alljpporn.com CNAME .
 *.alljpporn.com CNAME .
+allkarthit.com CNAME .
+*.allkarthit.com CNAME .
 allkickass.blogspot.com CNAME .
 *.allkickass.blogspot.com CNAME .
 allkindofporn.blogspot.com CNAME .
@@ -80092,6 +80408,8 @@ alt-und-geil.net CNAME .
 *.alt-und-geil.net CNAME .
 alt-und-geil.org CNAME .
 *.alt-und-geil.org CNAME .
+alt-wps.com.cn CNAME .
+*.alt-wps.com.cn CNAME .
 altaboo.com CNAME .
 *.altaboo.com CNAME .
 altabu-db1.blogspot.com CNAME .
