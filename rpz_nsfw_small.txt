@@ -1,16 +1,16 @@
-; Version: 202611301050
+; Version: 202611301110
 ; Title: oisd nsfw_small
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
-; Entries: 34738
-; Last modified: 2026-11-30T10:50:06+0000
+; Entries: 34740
+; Last modified: 2026-11-30T11:10:47+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1796032802 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1796036401 86400 3600 604800 30
  NS localhost.
 01tube.com CNAME .
 *.01tube.com CNAME .
@@ -7494,6 +7494,8 @@ dmsik.com CNAME .
 *.dmsik.com CNAME .
 dmzjmp.com CNAME .
 *.dmzjmp.com CNAME .
+dna300.com CNAME .
+*.dna300.com CNAME .
 dnaav.com CNAME .
 *.dnaav.com CNAME .
 do7go.com CNAME .
