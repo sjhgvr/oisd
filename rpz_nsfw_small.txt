@@ -1,16 +1,16 @@
-; Version: 202612020338
+; Version: 202612020440
 ; Title: oisd nsfw_small
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
-; Entries: 33020
-; Last modified: 2026-12-02T03:38:37+0000
+; Entries: 33024
+; Last modified: 2026-12-02T04:40:12+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1796180401 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1796184002 86400 3600 604800 30
  NS localhost.
 01tube.com CNAME .
 *.01tube.com CNAME .
@@ -586,6 +586,8 @@ $TTL 30
 *.58t.net CNAME .
 5ch.fun CNAME .
 *.5ch.fun CNAME .
+5ddd.com CNAME .
+*.5ddd.com CNAME .
 5gays.com CNAME .
 *.5gays.com CNAME .
 5kporn.com CNAME .
@@ -14420,6 +14422,8 @@ jjgirls.com CNAME .
 *.jjgirls.com CNAME .
 jjmhw.cc CNAME .
 *.jjmhw.cc CNAME .
+jk8.world CNAME .
+*.jk8.world CNAME .
 jkxxx.com CNAME .
 *.jkxxx.com CNAME .
 jlist.com CNAME .
