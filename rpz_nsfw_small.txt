@@ -1,16 +1,16 @@
-; Version: 202612051107
+; Version: 202612051239
 ; Title: oisd nsfw_small
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
-; Entries: 33094
-; Last modified: 2026-12-05T11:07:07+0000
+; Entries: 33098
+; Last modified: 2026-12-05T12:39:55+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1796468402 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1796472001 86400 3600 604800 30
  NS localhost.
 01tube.com CNAME .
 *.01tube.com CNAME .
@@ -232,6 +232,8 @@ $TTL 30
 *.1porn.press CNAME .
 1publicagent.com CNAME .
 *.1publicagent.com CNAME .
+1rokok.vip CNAME .
+*.1rokok.vip CNAME .
 1sextube.com CNAME .
 *.1sextube.com CNAME .
 1went.net CNAME .
@@ -3976,6 +3978,8 @@ bokepindoh.cash CNAME .
 *.bokepindoh.cash CNAME .
 bokepindoh.coupons CNAME .
 *.bokepindoh.coupons CNAME .
+bokepindoh.date CNAME .
+*.bokepindoh.date CNAME .
 bokepindoh.design CNAME .
 *.bokepindoh.design CNAME .
 bokepindoh.fitness CNAME .
