@@ -1,16 +1,16 @@
-; Version: 202612050106
+; Version: 202612050305
 ; Title: oisd small
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
-; Entries: 128520
-; Last modified: 2026-12-05T01:06:13+0000
+; Entries: 128518
+; Last modified: 2026-12-05T03:05:46+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1796432402 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1796439601 86400 3600 604800 30
  NS localhost.
 0-02.net CNAME .
 *.0-02.net CNAME .
@@ -102718,8 +102718,6 @@ swissadserver.ch CNAME .
 *.swissadserver.ch CNAME .
 switchadhub.com CNAME .
 *.switchadhub.com CNAME .
-switchofers.com CNAME .
-*.switchofers.com CNAME .
 switchtwentiesduty.com CNAME .
 *.switchtwentiesduty.com CNAME .
 swkjtstjnvogh.site CNAME .
