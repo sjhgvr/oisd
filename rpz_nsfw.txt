@@ -1,16 +1,16 @@
-; Version: 202612050107
+; Version: 202612050306
 ; Title: oisd nsfw
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
-; Entries: 880882
-; Last modified: 2026-12-05T01:07:36+0000
+; Entries: 880880
+; Last modified: 2026-12-05T03:06:57+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1796432402 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1796439601 86400 3600 604800 30
  NS localhost.
 0-0.asia CNAME .
 *.0-0.asia CNAME .
@@ -762000,8 +762000,6 @@ tianyin888.com CNAME .
 *.tianyin888.com CNAME .
 tianyiqi.com CNAME .
 *.tianyiqi.com CNAME .
-tianyisheng.com.cn CNAME .
-*.tianyisheng.com.cn CNAME .
 tianyou.net.cn CNAME .
 *.tianyou.net.cn CNAME .
 tianyoutengfei.com CNAME .
