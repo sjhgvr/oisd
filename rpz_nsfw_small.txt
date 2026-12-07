@@ -1,16 +1,16 @@
-; Version: 202612071743
+; Version: 202612071842
 ; Title: oisd nsfw_small
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
-; Entries: 33282
-; Last modified: 2026-12-07T17:43:23+0000
+; Entries: 33284
+; Last modified: 2026-12-07T18:42:29+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1796662802 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1796666402 86400 3600 604800 30
  NS localhost.
 01tube.com CNAME .
 *.01tube.com CNAME .
@@ -3926,6 +3926,8 @@ bokepcrot.host CNAME .
 *.bokepcrot.host CNAME .
 bokepcrot.land CNAME .
 *.bokepcrot.land CNAME .
+bokepcrot.lifestyle CNAME .
+*.bokepcrot.lifestyle CNAME .
 bokepcrot.tours CNAME .
 *.bokepcrot.tours CNAME .
 bokepcrot.vin CNAME .
