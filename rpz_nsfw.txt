@@ -1,16 +1,16 @@
-; Version: 202612092141
+; Version: 202612092208
 ; Title: oisd nsfw
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
-; Entries: 900864
-; Last modified: 2026-12-09T21:41:56+0000
+; Entries: 901044
+; Last modified: 2026-12-09T22:08:35+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1796850001 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1796853602 86400 3600 604800 30
  NS localhost.
 0-0.asia CNAME .
 *.0-0.asia CNAME .
@@ -7904,8 +7904,12 @@ $TTL 30
 *.18mhi.com CNAME .
 18mhi.ink CNAME .
 *.18mhi.ink CNAME .
+18mhi.live CNAME .
+*.18mhi.live CNAME .
 18mhi.net CNAME .
 *.18mhi.net CNAME .
+18mhi.one CNAME .
+*.18mhi.one CNAME .
 18mhx.com CNAME .
 *.18mhx.com CNAME .
 18miss.com CNAME .
@@ -10032,12 +10036,16 @@ $TTL 30
 *.1pl4lc.garden CNAME .
 1po69z.garden CNAME .
 *.1po69z.garden CNAME .
+1pondo.net CNAME .
+*.1pondo.net CNAME .
 1pondo.shop CNAME .
 *.1pondo.shop CNAME .
 1pondo.top CNAME .
 *.1pondo.top CNAME .
 1pondo.tv CNAME .
 *.1pondo.tv CNAME .
+1pondo.tw CNAME .
+*.1pondo.tw CNAME .
 1pondo.vip CNAME .
 *.1pondo.vip CNAME .
 1porn.cc CNAME .
@@ -25288,6 +25296,8 @@ $TTL 30
 *.51baoliao01.live CNAME .
 51baoliao01.media CNAME .
 *.51baoliao01.media CNAME .
+51baoliao01.one CNAME .
+*.51baoliao01.one CNAME .
 51baoliao01.vip CNAME .
 *.51baoliao01.vip CNAME .
 51baoliao01i.cloud CNAME .
@@ -25484,6 +25494,10 @@ $TTL 30
 *.51cgac.wiki CNAME .
 51cgapp.icu CNAME .
 *.51cgapp.icu CNAME .
+51cgapp.info CNAME .
+*.51cgapp.info CNAME .
+51cgapp.live CNAME .
+*.51cgapp.live CNAME .
 51cgapp.media CNAME .
 *.51cgapp.media CNAME .
 51cgay.cc CNAME .
@@ -25564,6 +25578,8 @@ $TTL 30
 *.51cgi.icu CNAME .
 51cgi.ink CNAME .
 *.51cgi.ink CNAME .
+51cgi.live CNAME .
+*.51cgi.live CNAME .
 51cgi.vip CNAME .
 *.51cgi.vip CNAME .
 51cgi.xyz CNAME .
@@ -25632,6 +25648,8 @@ $TTL 30
 *.51cgvip.ink CNAME .
 51cgvip.live CNAME .
 *.51cgvip.live CNAME .
+51cgvip.vip CNAME .
+*.51cgvip.vip CNAME .
 51cgvipi.cloud CNAME .
 *.51cgvipi.cloud CNAME .
 51cgw.com CNAME .
@@ -40910,6 +40928,8 @@ $TTL 30
 *.91cg.com CNAME .
 91cg.lat CNAME .
 *.91cg.lat CNAME .
+91cg.live CNAME .
+*.91cg.live CNAME .
 91cg.media CNAME .
 *.91cg.media CNAME .
 91cg.net CNAME .
@@ -43192,12 +43212,16 @@ $TTL 30
 *.91quanji.com CNAME .
 91quanji.info CNAME .
 *.91quanji.info CNAME .
+91quanji.ink CNAME .
+*.91quanji.ink CNAME .
 91quanji.live CNAME .
 *.91quanji.live CNAME .
 91quanji.ws CNAME .
 *.91quanji.ws CNAME .
 91quanjig.cloud CNAME .
 *.91quanjig.cloud CNAME .
+91quanjig.info CNAME .
+*.91quanjig.info CNAME .
 91quanjig.ink CNAME .
 *.91quanjig.ink CNAME .
 91quanjii.cloud CNAME .
@@ -53996,6 +54020,8 @@ administrative.garden CNAME .
 *.administrative.garden CNAME .
 adminkomik.blogspot.com CNAME .
 *.adminkomik.blogspot.com CNAME .
+adminlj.cn CNAME .
+*.adminlj.cn CNAME .
 adminmesum.blogspot.com CNAME .
 *.adminmesum.blogspot.com CNAME .
 adminpick.com CNAME .
@@ -64360,6 +64386,8 @@ afpalen.nl CNAME .
 *.afpalen.nl CNAME .
 afph82.blogspot.com CNAME .
 *.afph82.blogspot.com CNAME .
+afpohio.com CNAME .
+*.afpohio.com CNAME .
 afporno.lol CNAME .
 *.afporno.lol CNAME .
 afpsuncoast.org CNAME .
@@ -130218,6 +130246,8 @@ bgsportsinternational.uk CNAME .
 *.bgsportsinternational.uk CNAME .
 bgtxqmb.cn CNAME .
 *.bgtxqmb.cn CNAME .
+bgusgth.cn CNAME .
+*.bgusgth.cn CNAME .
 bgv758.sbs CNAME .
 *.bgv758.sbs CNAME .
 bgw1.com CNAME .
@@ -236628,6 +236658,8 @@ dtltms.com CNAME .
 *.dtltms.com CNAME .
 dtmbazar.com CNAME .
 *.dtmbazar.com CNAME .
+dtmm.com.cn CNAME .
+*.dtmm.com.cn CNAME .
 dtmnbyy.com CNAME .
 *.dtmnbyy.com CNAME .
 dtmxhn.com CNAME .
@@ -278428,6 +278460,8 @@ fh18.net CNAME .
 *.fh18.net CNAME .
 fh537.sbs CNAME .
 *.fh537.sbs CNAME .
+fh5dl.pro CNAME .
+*.fh5dl.pro CNAME .
 fh66.xyz CNAME .
 *.fh66.xyz CNAME .
 fh666.art CNAME .
@@ -306716,6 +306750,8 @@ fybeadult.sbs CNAME .
 *.fybeadult.sbs CNAME .
 fyc.io CNAME .
 *.fyc.io CNAME .
+fycraft.online CNAME .
+*.fycraft.online CNAME .
 fycss.com CNAME .
 *.fycss.com CNAME .
 fyct.com.cn CNAME .
@@ -325746,6 +325782,8 @@ gduroy.com CNAME .
 *.gduroy.com CNAME .
 gdvch2.blogspot.com CNAME .
 *.gdvch2.blogspot.com CNAME .
+gdw6699.com CNAME .
+*.gdw6699.com CNAME .
 gdwendover.blogspot.com CNAME .
 *.gdwendover.blogspot.com CNAME .
 gdwensheng.com CNAME .
@@ -370708,6 +370746,8 @@ hohoji.com CNAME .
 *.hohoji.com CNAME .
 hohoji.icu CNAME .
 *.hohoji.icu CNAME .
+hohoji.info CNAME .
+*.hohoji.info CNAME .
 hohoji.ink CNAME .
 *.hohoji.ink CNAME .
 hohoji.net CNAME .
@@ -372914,6 +372954,8 @@ hongdou-manju.com CNAME .
 *.hongdou-manju.com CNAME .
 hongdou-mogai-duanjuu.cn CNAME .
 *.hongdou-mogai-duanjuu.cn CNAME .
+hongdou-shipina.cn CNAME .
+*.hongdou-shipina.cn CNAME .
 hongdou-yingshi.com CNAME .
 *.hongdou-yingshi.com CNAME .
 hongdoua.vip CNAME .
@@ -372922,6 +372964,8 @@ hongdoufan.com CNAME .
 *.hongdoufan.com CNAME .
 hongdoujiaoyou.com CNAME .
 *.hongdoujiaoyou.com CNAME .
+hongdoushipinn.cn CNAME .
+*.hongdoushipinn.cn CNAME .
 hongduad.com CNAME .
 *.hongduad.com CNAME .
 hongdys.com CNAME .
@@ -388506,6 +388550,8 @@ hujis.org CNAME .
 *.hujis.org CNAME .
 hukadre.shop CNAME .
 *.hukadre.shop CNAME .
+hukelc.com CNAME .
+*.hukelc.com CNAME .
 hukoris.blogspot.com CNAME .
 *.hukoris.blogspot.com CNAME .
 hukoujia.com CNAME .
@@ -417186,6 +417232,8 @@ javffmo.info CNAME .
 *.javffmo.info CNAME .
 javffmo.ink CNAME .
 *.javffmo.ink CNAME .
+javffmo.live CNAME .
+*.javffmo.live CNAME .
 javffmo.one CNAME .
 *.javffmo.one CNAME .
 javffmo.vip CNAME .
@@ -426526,6 +426574,8 @@ jkerodouga.com CNAME .
 *.jkerodouga.com CNAME .
 jkeroina.net CNAME .
 *.jkeroina.net CNAME .
+jkforum.cc CNAME .
+*.jkforum.cc CNAME .
 jkforum.info CNAME .
 *.jkforum.info CNAME .
 jkforum.ink CNAME .
@@ -501728,6 +501778,8 @@ mengniyuan.com CNAME .
 *.mengniyuan.com CNAME .
 mengrentang.xyz CNAME .
 *.mengrentang.xyz CNAME .
+mengruitao.cn CNAME .
+*.mengruitao.cn CNAME .
 mengsen.cc CNAME .
 *.mengsen.cc CNAME .
 mengseshe.com CNAME .
@@ -566984,6 +567036,8 @@ oxotube.com CNAME .
 *.oxotube.com CNAME .
 oxpaha.ru CNAME .
 *.oxpaha.ru CNAME .
+oxpml.com CNAME .
+*.oxpml.com CNAME .
 oxporevo.com CNAME .
 *.oxporevo.com CNAME .
 oxporno.org CNAME .
@@ -631830,6 +631884,8 @@ pqfvg.cn CNAME .
 *.pqfvg.cn CNAME .
 pqg918.sbs CNAME .
 *.pqg918.sbs CNAME .
+pqgkj.com CNAME .
+*.pqgkj.com CNAME .
 pqh261.sbs CNAME .
 *.pqh261.sbs CNAME .
 pqhybuxo.cc CNAME .
@@ -740702,6 +740758,8 @@ somanyporn.com CNAME .
 *.somanyporn.com CNAME .
 somasnakeoil.net CNAME .
 *.somasnakeoil.net CNAME .
+somatoto.org CNAME .
+*.somatoto.org CNAME .
 sombokx.blogspot.com CNAME .
 *.sombokx.blogspot.com CNAME .
 sombravideo.com.br CNAME .
@@ -761274,6 +761332,8 @@ t66yy.info CNAME .
 *.t66yy.info CNAME .
 t66yy.ink CNAME .
 *.t66yy.ink CNAME .
+t66yy.live CNAME .
+*.t66yy.live CNAME .
 t66yy.net CNAME .
 *.t66yy.net CNAME .
 t66yy.vip CNAME .
@@ -764106,6 +764166,8 @@ taozi06.com CNAME .
 *.taozi06.com CNAME .
 taozi5.net CNAME .
 *.taozi5.net CNAME .
+taozi8.cc CNAME .
+*.taozi8.cc CNAME .
 taozi8.cloud CNAME .
 *.taozi8.cloud CNAME .
 taozi8.org CNAME .
@@ -777464,6 +777526,8 @@ theporndude.vip CNAME .
 *.theporndude.vip CNAME .
 theporndude.wiki CNAME .
 *.theporndude.wiki CNAME .
+theporndude.ws CNAME .
+*.theporndude.ws CNAME .
 theporndude.yachts CNAME .
 *.theporndude.yachts CNAME .
 theporndudeaiporn.com CNAME .
@@ -793690,6 +793754,8 @@ triple-otaku.blogspot.com CNAME .
 *.triple-otaku.blogspot.com CNAME .
 triple-sexy.blogspot.com CNAME .
 *.triple-sexy.blogspot.com CNAME .
+triple7deals.com CNAME .
+*.triple7deals.com CNAME .
 tripleaspanking.com CNAME .
 *.tripleaspanking.com CNAME .
 tripledbabe.com CNAME .
@@ -794054,6 +794120,8 @@ trsexhikaye.com CNAME .
 *.trsexhikaye.com CNAME .
 trsexposed.blogspot.com CNAME .
 *.trsexposed.blogspot.com CNAME .
+trsfqur.com.cn CNAME .
+*.trsfqur.com.cn CNAME .
 trsplt.cc CNAME .
 *.trsplt.cc CNAME .
 trsqm.com CNAME .
@@ -795820,6 +795888,8 @@ ttdjmatch.com CNAME .
 *.ttdjmatch.com CNAME .
 ttdm0.me CNAME .
 *.ttdm0.me CNAME .
+ttdm00.me CNAME .
+*.ttdm00.me CNAME .
 ttdm12.me CNAME .
 *.ttdm12.me CNAME .
 ttdm13.me CNAME .
@@ -803534,6 +803604,8 @@ ueporn.com CNAME .
 *.ueporn.com CNAME .
 uermujeressexy456789.blogspot.com CNAME .
 *.uermujeressexy456789.blogspot.com CNAME .
+uerohkg.cn CNAME .
+*.uerohkg.cn CNAME .
 ues396.sbs CNAME .
 *.ues396.sbs CNAME .
 uesese.cn CNAME .
@@ -807944,6 +808016,8 @@ uqxyxuh.cn CNAME .
 *.uqxyxuh.cn CNAME .
 uqyqstt.org CNAME .
 *.uqyqstt.org CNAME .
+uqzkzoq.com.cn CNAME .
+*.uqzkzoq.com.cn CNAME .
 uqzuaq.cn CNAME .
 *.uqzuaq.cn CNAME .
 ur-geil.de CNAME .
@@ -811558,6 +811632,8 @@ vantototo.com CNAME .
 *.vantototo.com CNAME .
 vanweers.com CNAME .
 *.vanweers.com CNAME .
+vanxkizlar.site CNAME .
+*.vanxkizlar.site CNAME .
 vanxsitesi.xyz CNAME .
 *.vanxsitesi.xyz CNAME .
 vanym.free.fr CNAME .
@@ -813610,6 +813686,8 @@ vhq281.sbs CNAME .
 *.vhq281.sbs CNAME .
 vhr815.sbs CNAME .
 *.vhr815.sbs CNAME .
+vhruaaz.com.cn CNAME .
+*.vhruaaz.com.cn CNAME .
 vhsdvdr009.blogspot.com CNAME .
 *.vhsdvdr009.blogspot.com CNAME .
 vhsdvdrip-xxx.blogspot.com CNAME .
@@ -818004,6 +818082,8 @@ viet69.gold CNAME .
 *.viet69.gold CNAME .
 viet69.help CNAME .
 *.viet69.help CNAME .
+viet69.hot CNAME .
+*.viet69.hot CNAME .
 viet69.icu CNAME .
 *.viet69.icu CNAME .
 viet69.ke CNAME .
@@ -819212,6 +819292,8 @@ vip595.cc CNAME .
 *.vip595.cc CNAME .
 vip68dl.com CNAME .
 *.vip68dl.com CNAME .
+vip777au.info CNAME .
+*.vip777au.info CNAME .
 vip777au.me CNAME .
 *.vip777au.me CNAME .
 vip82004nz.blogspot.com CNAME .
@@ -819388,10 +819470,14 @@ vipescortagency.in CNAME .
 *.vipescortagency.in CNAME .
 vipescortankara.org CNAME .
 *.vipescortankara.org CNAME .
+vipescortinkarachi.com CNAME .
+*.vipescortinkarachi.com CNAME .
 vipescortistanbul.top CNAME .
 *.vipescortistanbul.top CNAME .
 vipescortizmir.com CNAME .
 *.vipescortizmir.com CNAME .
+vipescortizmir.net CNAME .
+*.vipescortizmir.net CNAME .
 vipescortlari.org CNAME .
 *.vipescortlari.org CNAME .
 vipescortparis.com CNAME .
@@ -821586,6 +821672,8 @@ viyi56.com CNAME .
 *.viyi56.com CNAME .
 viyrj.com CNAME .
 *.viyrj.com CNAME .
+vizerandevuizmir.xyz CNAME .
+*.vizerandevuizmir.xyz CNAME .
 vizetakipizmir.com CNAME .
 *.vizetakipizmir.com CNAME .
 vizetu.info CNAME .
@@ -823010,6 +823098,8 @@ voglioporno.net CNAME .
 *.voglioporno.net CNAME .
 vogliotrans.it CNAME .
 *.vogliotrans.it CNAME .
+vogtgbm.com.cn CNAME .
+*.vogtgbm.com.cn CNAME .
 vogue-deco.com CNAME .
 *.vogue-deco.com CNAME .
 vogue-x.com CNAME .
@@ -824410,6 +824500,8 @@ vqw372.sbs CNAME .
 *.vqw372.sbs CNAME .
 vqwpys.cn CNAME .
 *.vqwpys.cn CNAME .
+vqxf0vq.asia CNAME .
+*.vqxf0vq.asia CNAME .
 vr-adult-video.com CNAME .
 *.vr-adult-video.com CNAME .
 vr-adult.net CNAME .
@@ -825916,6 +826008,8 @@ vvoce.blogspot.com CNAME .
 *.vvoce.blogspot.com CNAME .
 vvonet.com CNAME .
 *.vvonet.com CNAME .
+vvpgkik.com.cn CNAME .
+*.vvpgkik.com.cn CNAME .
 vvqrlb.cn CNAME .
 *.vvqrlb.cn CNAME .
 vvr56.com CNAME .
@@ -826018,6 +826112,8 @@ vwqipei.com CNAME .
 *.vwqipei.com CNAME .
 vwr381.sbs CNAME .
 *.vwr381.sbs CNAME .
+vwupgtt.com.cn CNAME .
+*.vwupgtt.com.cn CNAME .
 vwvskqs.cn CNAME .
 *.vwvskqs.cn CNAME .
 vww3.com CNAME .
@@ -826116,6 +826212,8 @@ vxnxx.pro CNAME .
 *.vxnxx.pro CNAME .
 vxonews.com CNAME .
 *.vxonews.com CNAME .
+vxowkdx.com.cn CNAME .
+*.vxowkdx.com.cn CNAME .
 vxpartner.de CNAME .
 *.vxpartner.de CNAME .
 vxporn.blogspot.com CNAME .
@@ -826260,6 +826358,8 @@ vzc360.com CNAME .
 *.vzc360.com CNAME .
 vzc980.sbs CNAME .
 *.vzc980.sbs CNAME .
+vzcuzdb.com.cn CNAME .
+*.vzcuzdb.com.cn CNAME .
 vzd8s.top CNAME .
 *.vzd8s.top CNAME .
 vzdohy.ru CNAME .
@@ -826754,6 +826854,8 @@ wacow.net CNAME .
 *.wacow.net CNAME .
 wadamov.cc CNAME .
 *.wadamov.cc CNAME .
+wademagazine.com CNAME .
+*.wademagazine.com CNAME .
 wademov.cc CNAME .
 *.wademov.cc CNAME .
 wadhai.cfd CNAME .
@@ -826796,6 +826898,8 @@ wah572.sbs CNAME .
 *.wah572.sbs CNAME .
 wah942.sbs CNAME .
 *.wah942.sbs CNAME .
+wahasi.cloud CNAME .
+*.wahasi.cloud CNAME .
 wahmbahm.com CNAME .
 *.wahmbahm.com CNAME .
 wahnl.com CNAME .
@@ -826876,6 +826980,8 @@ waitsex.com CNAME .
 *.waitsex.com CNAME .
 waitwatchporn.com CNAME .
 *.waitwatchporn.com CNAME .
+waiwaiyy.cn CNAME .
+*.waiwaiyy.cn CNAME .
 waiwangduanjuu.cn CNAME .
 *.waiwangduanjuu.cn CNAME .
 waixue.com.cn CNAME .
@@ -827744,6 +827850,8 @@ wanuokj.com CNAME .
 *.wanuokj.com CNAME .
 wanwjjch.com.cn CNAME .
 *.wanwjjch.com.cn CNAME .
+wanwjjch.hl.cn CNAME .
+*.wanwjjch.hl.cn CNAME .
 wanwogo.cn CNAME .
 *.wanwogo.cn CNAME .
 wanwu45.com CNAME .
@@ -827768,6 +827876,8 @@ wanwuu.com CNAME .
 *.wanwuu.com CNAME .
 wanxiangliyi.com CNAME .
 *.wanxiangliyi.com CNAME .
+wanxiangys.cn CNAME .
+*.wanxiangys.cn CNAME .
 wanxiangyy.cn CNAME .
 *.wanxiangyy.cn CNAME .
 wanxinreneng.com CNAME .
@@ -828256,6 +828366,8 @@ washingtondc-escorts.com CNAME .
 *.washingtondc-escorts.com CNAME .
 washingtondcadultchat.blogspot.com CNAME .
 *.washingtondcadultchat.blogspot.com CNAME .
+washingtondcescorts.club CNAME .
+*.washingtondcescorts.club CNAME .
 washingtondcescortsx.com CNAME .
 *.washingtondcescortsx.com CNAME .
 washingtonflirt.com CNAME .
@@ -829576,6 +829688,8 @@ wd275.sbs CNAME .
 *.wd275.sbs CNAME .
 wd394.sbs CNAME .
 *.wd394.sbs CNAME .
+wd40.ink CNAME .
+*.wd40.ink CNAME .
 wd40b.com CNAME .
 *.wd40b.com CNAME .
 wd5688.com CNAME .
@@ -829918,6 +830032,8 @@ web-hdduanju.com CNAME .
 *.web-hdduanju.com CNAME .
 web-hgaiduanjukan.cn CNAME .
 *.web-hgaiduanjukan.cn CNAME .
+web-hgduanju.com CNAME .
+*.web-hgduanju.com CNAME .
 web-hongdouduanju.com CNAME .
 *.web-hongdouduanju.com CNAME .
 web-hongdoujuchang.com CNAME .
@@ -832394,6 +832510,8 @@ webcamteens.com CNAME .
 *.webcamteens.com CNAME .
 webcamteens.icu CNAME .
 *.webcamteens.icu CNAME .
+webcamteens.site CNAME .
+*.webcamteens.site CNAME .
 webcamtelefonsex-live.com CNAME .
 *.webcamtelefonsex-live.com CNAME .
 webcamtelefonsex.net CNAME .
@@ -832966,6 +833084,8 @@ webswingers.com CNAME .
 *.webswingers.com CNAME .
 webtasarimevi.com CNAME .
 *.webtasarimevi.com CNAME .
+webtasarimistanbul.club CNAME .
+*.webtasarimistanbul.club CNAME .
 webteenslist.com CNAME .
 *.webteenslist.com CNAME .
 webtoon.xyz CNAME .
@@ -833328,6 +833448,8 @@ weida888.com CNAME .
 *.weida888.com CNAME .
 weidaigo.com CNAME .
 *.weidaigo.com CNAME .
+weidaoyi.cn CNAME .
+*.weidaoyi.cn CNAME .
 weidaqb.com CNAME .
 *.weidaqb.com CNAME .
 weidazhuangshi.com CNAME .
@@ -833336,6 +833458,8 @@ weide345.com CNAME .
 *.weide345.com CNAME .
 weidiupsita.com CNAME .
 *.weidiupsita.com CNAME .
+weidouyun.cn CNAME .
+*.weidouyun.cn CNAME .
 weiduanju365.cn CNAME .
 *.weiduanju365.cn CNAME .
 weiduw.com CNAME .
@@ -833584,6 +833708,8 @@ weizhkm.cn CNAME .
 *.weizhkm.cn CNAME .
 weizhuangzhinanmanjuquanji.cn CNAME .
 *.weizhuangzhinanmanjuquanji.cn CNAME .
+weizhuangzhinanmanjuquanjiguankanwushanjian.cn CNAME .
+*.weizhuangzhinanmanjuquanjiguankanwushanjian.cn CNAME .
 weizhuangzhinanwuwubanmanju.cn CNAME .
 *.weizhuangzhinanwuwubanmanju.cn CNAME .
 wej3n.com CNAME .
@@ -833998,6 +834124,8 @@ wenolarixugyfa.blogspot.com CNAME .
 *.wenolarixugyfa.blogspot.com CNAME .
 wenquandianshang.com CNAME .
 *.wenquandianshang.com CNAME .
+wenquanjudelaobanniangdongmanneirongshishenme.cn CNAME .
+*.wenquanjudelaobanniangdongmanneirongshishenme.cn CNAME .
 wenquanwudelaobannianggushimingcheng.cn CNAME .
 *.wenquanwudelaobannianggushimingcheng.cn CNAME .
 wenquanwudelaobanniangmingchengshishenme.cn CNAME .
@@ -834918,6 +835046,8 @@ wfb964.sbs CNAME .
 *.wfb964.sbs CNAME .
 wfbeichen.com CNAME .
 *.wfbeichen.com CNAME .
+wfbeitejixie.com CNAME .
+*.wfbeitejixie.com CNAME .
 wfbffvv.com.cn CNAME .
 *.wfbffvv.com.cn CNAME .
 wfbst.cn CNAME .
@@ -835158,6 +835288,8 @@ wgyud.cn CNAME .
 *.wgyud.cn CNAME .
 wgyzi.com CNAME .
 *.wgyzi.com CNAME .
+wgziukn.com.cn CNAME .
+*.wgziukn.com.cn CNAME .
 wgzmqt.com CNAME .
 *.wgzmqt.com CNAME .
 wh-pzw.com CNAME .
@@ -835514,6 +835646,8 @@ whdywh.com CNAME .
 *.whdywh.com CNAME .
 whe854.sbs CNAME .
 *.whe854.sbs CNAME .
+wheatonillinoishomes.com CNAME .
+*.wheatonillinoishomes.com CNAME .
 whecguard.com CNAME .
 *.whecguard.com CNAME .
 wheels.cheap CNAME .
@@ -835912,6 +836046,8 @@ whitneygunnslatinaabuse.com CNAME .
 *.whitneygunnslatinaabuse.com CNAME .
 whitoutregistretionsexchat.blogspot.com CNAME .
 *.whitoutregistretionsexchat.blogspot.com CNAME .
+whitsundayportside.com CNAME .
+*.whitsundayportside.com CNAME .
 whj365.com CNAME .
 *.whj365.com CNAME .
 whj906.com CNAME .
@@ -836012,6 +836148,8 @@ whofkme.cyou CNAME .
 *.whofkme.cyou CNAME .
 whofucks.me CNAME .
 *.whofucks.me CNAME .
+whoiscx.cn CNAME .
+*.whoiscx.cn CNAME .
 whoisgaming.com CNAME .
 *.whoisgaming.com CNAME .
 whoisgosnell.com CNAME .
@@ -836490,6 +836628,8 @@ whztpx.com CNAME .
 *.whztpx.com CNAME .
 whztyh.com CNAME .
 *.whztyh.com CNAME .
+whzzrk.com CNAME .
+*.whzzrk.com CNAME .
 wi01.top CNAME .
 *.wi01.top CNAME .
 wi16.top CNAME .
@@ -838194,12 +838334,16 @@ windowporn.net CNAME .
 *.windowporn.net CNAME .
 windowsdesign.ru CNAME .
 *.windowsdesign.ru CNAME .
+windowskeymart.com CNAME .
+*.windowskeymart.com CNAME .
 windowsmoviemakers.com CNAME .
 *.windowsmoviemakers.com CNAME .
 windowsxpserial10.blogspot.com CNAME .
 *.windowsxpserial10.blogspot.com CNAME .
 windporn.com CNAME .
 *.windporn.com CNAME .
+windsad.com CNAME .
+*.windsad.com CNAME .
 windseekers.ru CNAME .
 *.windseekers.ru CNAME .
 windsorsexbook.ca CNAME .
@@ -838296,10 +838440,14 @@ winsarchives.com CNAME .
 *.winsarchives.com CNAME .
 winsdorlocksescorts.blogspot.com CNAME .
 *.winsdorlocksescorts.blogspot.com CNAME .
+winshift77.com CNAME .
+*.winshift77.com CNAME .
 winson-material.com CNAME .
 *.winson-material.com CNAME .
 winspiritloginn.net CNAME .
 *.winspiritloginn.net CNAME .
+winstar96au.com CNAME .
+*.winstar96au.com CNAME .
 winstonsbeautifulwomen.blogspot.com CNAME .
 *.winstonsbeautifulwomen.blogspot.com CNAME .
 winsunsports.com CNAME .
@@ -838324,6 +838472,8 @@ winvegasplus-lofty.com CNAME .
 *.winvegasplus-lofty.com CNAME .
 winwinporn.blogspot.com CNAME .
 *.winwinporn.blogspot.com CNAME .
+winwinpr.com CNAME .
+*.winwinpr.com CNAME .
 winwizard.icu CNAME .
 *.winwizard.icu CNAME .
 winx.blog CNAME .
@@ -838700,6 +838850,8 @@ wjgagok.org CNAME .
 *.wjgagok.org CNAME .
 wjgmj.asia CNAME .
 *.wjgmj.asia CNAME .
+wjgraphite.com CNAME .
+*.wjgraphite.com CNAME .
 wjhfks.com CNAME .
 *.wjhfks.com CNAME .
 wjhlwzhs.com CNAME .
@@ -838852,8 +839004,12 @@ wkg688.sbs CNAME .
 *.wkg688.sbs CNAME .
 wkhhbio.com CNAME .
 *.wkhhbio.com CNAME .
+wkhtvlh.com.cn CNAME .
+*.wkhtvlh.com.cn CNAME .
 wkk777.com CNAME .
 *.wkk777.com CNAME .
+wkkhemm.com.cn CNAME .
+*.wkkhemm.com.cn CNAME .
 wkksxxx.com CNAME .
 *.wkksxxx.com CNAME .
 wklog.com CNAME .
@@ -839048,6 +839204,8 @@ wlxrcl.com CNAME .
 *.wlxrcl.com CNAME .
 wlxyf.com CNAME .
 *.wlxyf.com CNAME .
+wlxyss.com CNAME .
+*.wlxyss.com CNAME .
 wlylsj.com CNAME .
 *.wlylsj.com CNAME .
 wlyouxian.com CNAME .
@@ -839336,6 +839494,8 @@ wnflb99.com CNAME .
 *.wnflb99.com CNAME .
 wnhds.com CNAME .
 *.wnhds.com CNAME .
+wnjkkbo.com.cn CNAME .
+*.wnjkkbo.com.cn CNAME .
 wnjuavt.cc CNAME .
 *.wnjuavt.cc CNAME .
 wnlink.ru CNAME .
@@ -839448,6 +839608,8 @@ woaissq.com CNAME .
 *.woaissq.com CNAME .
 woaiwg.com.cn CNAME .
 *.woaiwg.com.cn CNAME .
+woaiyueliangwangb.hl.cn CNAME .
+*.woaiyueliangwangb.hl.cn CNAME .
 woajg.com CNAME .
 *.woajg.com CNAME .
 woateenporn.com CNAME .
@@ -839472,6 +839634,8 @@ wocenjwi.cfd CNAME .
 *.wocenjwi.cfd CNAME .
 wocenjwi.cyou CNAME .
 *.wocenjwi.cyou CNAME .
+wochitech.com CNAME .
+*.wochitech.com CNAME .
 wodadz.com CNAME .
 *.wodadz.com CNAME .
 wodapaa.com CNAME .
@@ -839968,6 +840132,8 @@ womenxxxwebemilfs.com CNAME .
 *.womenxxxwebemilfs.com CNAME .
 womenyoungporn.pages.dev CNAME .
 *.womenyoungporn.pages.dev CNAME .
+womenzailaiyiciguankanrijuzaixian.cn CNAME .
+*.womenzailaiyiciguankanrijuzaixian.cn CNAME .
 womkl.cn CNAME .
 *.womkl.cn CNAME .
 womoxing.com CNAME .
@@ -840124,6 +840290,8 @@ wooiav.com CNAME .
 *.wooiav.com CNAME .
 wooibs.com CNAME .
 *.wooibs.com CNAME .
+wooingankaraesc.pro CNAME .
+*.wooingankaraesc.pro CNAME .
 woolbondage.com CNAME .
 *.woolbondage.com CNAME .
 woolhot.com CNAME .
@@ -841010,6 +841178,8 @@ wpadultthemes.xyz CNAME .
 *.wpadultthemes.xyz CNAME .
 wpairlines.com CNAME .
 *.wpairlines.com CNAME .
+wpakwdt.com.cn CNAME .
+*.wpakwdt.com.cn CNAME .
 wpay.homes CNAME .
 *.wpay.homes CNAME .
 wpblog777.blogspot.com CNAME .
@@ -841022,6 +841192,8 @@ wpc902.com CNAME .
 *.wpc902.com CNAME .
 wpc903.com CNAME .
 *.wpc903.com CNAME .
+wpcmedical.com CNAME .
+*.wpcmedical.com CNAME .
 wpdpj.com CNAME .
 *.wpdpj.com CNAME .
 wpendikescort.com CNAME .
@@ -841080,6 +841252,8 @@ wprint.icu CNAME .
 *.wprint.icu CNAME .
 wprqh.cn CNAME .
 *.wprqh.cn CNAME .
+wps-cn-index.com.cn CNAME .
+*.wps-cn-index.com.cn CNAME .
 wps2021.cn CNAME .
 *.wps2021.cn CNAME .
 wps617.com CNAME .
@@ -841292,6 +841466,8 @@ writtenupdatetv.com CNAME .
 *.writtenupdatetv.com CNAME .
 wrj977.sbs CNAME .
 *.wrj977.sbs CNAME .
+wrjpx.cc CNAME .
+*.wrjpx.cc CNAME .
 wrkwrsa.cn CNAME .
 *.wrkwrsa.cn CNAME .
 wrldsex.com CNAME .
@@ -841426,6 +841602,8 @@ wsg922.sbs CNAME .
 *.wsg922.sbs CNAME .
 wsgogo.com CNAME .
 *.wsgogo.com CNAME .
+wshankara.one CNAME .
+*.wshankara.one CNAME .
 wshdia-c.lol CNAME .
 *.wshdia-c.lol CNAME .
 wshdia-q.lol CNAME .
@@ -841530,6 +841708,8 @@ wtafans.com CNAME .
 *.wtafans.com CNAME .
 wtarfg.asia CNAME .
 *.wtarfg.asia CNAME .
+wtasyde.com.cn CNAME .
+*.wtasyde.com.cn CNAME .
 wtbc.me CNAME .
 *.wtbc.me CNAME .
 wtbcc.com CNAME .
