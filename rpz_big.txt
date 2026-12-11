@@ -1,16 +1,16 @@
-; Version: 202612111005
+; Version: 202612111107
 ; Title: oisd big
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
-; Entries: 427000
-; Last modified: 2026-12-11T10:05:18+0000
+; Entries: 427002
+; Last modified: 2026-12-11T11:07:10+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1796983201 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1796986801 86400 3600 604800 30
  NS localhost.
 0-0-2day.vercel.app CNAME .
 *.0-0-2day.vercel.app CNAME .
@@ -181078,6 +181078,8 @@ ig-verificationsupport.com CNAME .
 *.ig-verificationsupport.com CNAME .
 ig.hawkykhass.cfd CNAME .
 *.ig.hawkykhass.cfd CNAME .
+ig.kthb.app CNAME .
+*.ig.kthb.app CNAME .
 ig6a98qw2l.firebaseapp.com CNAME .
 *.ig6a98qw2l.firebaseapp.com CNAME .
 ig6a98qw2l.web.app CNAME .
