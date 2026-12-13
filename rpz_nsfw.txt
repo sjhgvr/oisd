@@ -1,16 +1,16 @@
-; Version: 202612130952
+; Version: 202612131110
 ; Title: oisd nsfw
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
-; Entries: 892296
-; Last modified: 2026-12-13T09:52:42+0000
+; Entries: 892298
+; Last modified: 2026-12-13T11:10:18+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1797152402 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1797156002 86400 3600 604800 30
  NS localhost.
 0-0.asia CNAME .
 *.0-0.asia CNAME .
@@ -744132,6 +744132,8 @@ superpornofoto.com CNAME .
 *.superpornofoto.com CNAME .
 superpornotop.com CNAME .
 *.superpornotop.com CNAME .
+superpornotop.net CNAME .
+*.superpornotop.net CNAME .
 superpornotube.com CNAME .
 *.superpornotube.com CNAME .
 superpornovideo.com CNAME .
