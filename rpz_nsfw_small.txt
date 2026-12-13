@@ -1,16 +1,16 @@
-; Version: 202612131608
+; Version: 202612131710
 ; Title: oisd nsfw_small
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
-; Entries: 33016
-; Last modified: 2026-12-13T16:08:28+0000
+; Entries: 33018
+; Last modified: 2026-12-13T17:10:02+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1797177602 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1797181201 86400 3600 604800 30
  NS localhost.
 0001xhamster.com CNAME .
 *.0001xhamster.com CNAME .
@@ -692,6 +692,8 @@ $TTL 30
 *.85po.net CNAME .
 85ro.com CNAME .
 *.85ro.com CNAME .
+870.jp CNAME .
+*.870.jp CNAME .
 88cuci.asia CNAME .
 *.88cuci.asia CNAME .
 88manhua.cc CNAME .
