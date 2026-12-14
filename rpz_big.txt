@@ -1,16 +1,16 @@
-; Version: 202612141710
+; Version: 202612141828
 ; Title: oisd big
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
-; Entries: 429294
-; Last modified: 2026-12-14T17:10:38+0000
+; Entries: 429292
+; Last modified: 2026-12-14T18:28:46+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1797268231 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1797272919 86400 3600 604800 30
  NS localhost.
 0-0-2day.vercel.app CNAME .
 *.0-0-2day.vercel.app CNAME .
@@ -115288,8 +115288,6 @@ discord-acc.ru CNAME .
 *.discord-acc.ru CNAME .
 discord-access.com CNAME .
 *.discord-access.com CNAME .
-discord-accounts.com CNAME .
-*.discord-accounts.com CNAME .
 discord-accounts.ru CNAME .
 *.discord-accounts.ru CNAME .
 discord-api.com CNAME .
