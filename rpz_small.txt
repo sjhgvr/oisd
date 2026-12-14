@@ -1,16 +1,16 @@
-; Version: 202612132205
+; Version: 202612140606
 ; Title: oisd small
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
-; Entries: 129676
-; Last modified: 2026-12-13T22:05:57+0000
+; Entries: 129674
+; Last modified: 2026-12-14T06:06:59+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1797199202 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1797228002 86400 3600 604800 30
  NS localhost.
 0-02.net CNAME .
 *.0-02.net CNAME .
@@ -7918,8 +7918,6 @@ ad.wavu.hu CNAME .
 *.ad.wavu.hu CNAME .
 ad.weibo.com CNAME .
 *.ad.weibo.com CNAME .
-ad.weplayer.cc CNAME .
-*.ad.weplayer.cc CNAME .
 ad.winrar.com.cn CNAME .
 *.ad.winrar.com.cn CNAME .
 ad.woman.mynavi.jp CNAME .
@@ -30066,8 +30064,6 @@ crosspromo.voodoo.io CNAME .
 *.crosspromo.voodoo.io CNAME .
 crosspromotion-us.avosapps.us CNAME .
 *.crosspromotion-us.avosapps.us CNAME .
-crosspromotion.weplayer.cc CNAME .
-*.crosspromotion.weplayer.cc CNAME .
 crotalmoonman.com CNAME .
 *.crotalmoonman.com CNAME .
 crottaldrudged.com CNAME .
@@ -118630,6 +118626,8 @@ wenxue.weimeifan.net CNAME .
 *.wenxue.weimeifan.net CNAME .
 wenxue.youzhicn.com CNAME .
 *.wenxue.youzhicn.com CNAME .
+weplayer.cc CNAME .
+*.weplayer.cc CNAME .
 weptnastyturmoil.com CNAME .
 *.weptnastyturmoil.com CNAME .
 weptseasickrhythm.com CNAME .
