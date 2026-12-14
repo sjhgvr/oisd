@@ -1,16 +1,16 @@
-; Version: 202612141708
+; Version: 202612141710
 ; Title: oisd big
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
-; Entries: 429296
-; Last modified: 2026-12-14T17:08:04+0000
+; Entries: 429294
+; Last modified: 2026-12-14T17:10:38+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1797267602 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1797268231 86400 3600 604800 30
  NS localhost.
 0-0-2day.vercel.app CNAME .
 *.0-0-2day.vercel.app CNAME .
@@ -343090,8 +343090,6 @@ static.ammoland.com CNAME .
 *.static.ammoland.com CNAME .
 static.amplifai.it.com CNAME .
 *.static.amplifai.it.com CNAME .
-static.amplitude.com CNAME .
-*.static.amplitude.com CNAME .
 static.aottercdn.com CNAME .
 *.static.aottercdn.com CNAME .
 static.apester.com CNAME .
