@@ -1,16 +1,16 @@
-; Version: 202612151439
+; Version: 202612151752
 ; Title: oisd small
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
-; Entries: 137288
-; Last modified: 2026-12-15T14:39:47+0000
+; Entries: 137278
+; Last modified: 2026-12-15T17:52:15+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1797343202 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1797354002 86400 3600 604800 30
  NS localhost.
 0-02.net CNAME .
 *.0-02.net CNAME .
@@ -506,6 +506,8 @@ $TTL 30
 *.104i5bbzs.com CNAME .
 1090pjopm.de CNAME .
 *.1090pjopm.de CNAME .
+10b68222ab.com CNAME .
+*.10b68222ab.com CNAME .
 10bet.com CNAME .
 *.10bet.com CNAME .
 10dc04504e.com CNAME .
@@ -1372,8 +1374,6 @@ $TTL 30
 *.1a9cb1c203.7d7a497317.com CNAME .
 1aa0yygqst.com CNAME .
 *.1aa0yygqst.com CNAME .
-1ad397fd59.10b68222ab.com CNAME .
-*.1ad397fd59.10b68222ab.com CNAME .
 1adda2699c.com CNAME .
 *.1adda2699c.com CNAME .
 1adi9wenq.com CNAME .
@@ -2090,8 +2090,6 @@ $TTL 30
 *.2a7d908472.com CNAME .
 2aa502e2fe.com CNAME .
 *.2aa502e2fe.com CNAME .
-2ab71df24a.69bf22a94d.com CNAME .
-*.2ab71df24a.69bf22a94d.com CNAME .
 2aefgbf.de CNAME .
 *.2aefgbf.de CNAME .
 2agmk5mh07.com CNAME .
@@ -4150,6 +4148,8 @@ $TTL 30
 *.699bhnbkhefwieozi67lzx3ltf.cyou CNAME .
 69b31e7623.com CNAME .
 *.69b31e7623.com CNAME .
+69bf22a94d.com CNAME .
+*.69bf22a94d.com CNAME .
 69v.club CNAME .
 *.69v.club CNAME .
 6a4876c08c.com CNAME .
@@ -5692,8 +5692,6 @@ $TTL 30
 *.9pbeoey9j.com CNAME .
 9pmxhcifexr2xruhzi52zt.cfd CNAME .
 *.9pmxhcifexr2xruhzi52zt.cfd CNAME .
-9prmr.jyl3b2lgnggvfoeezg3glo5bi6r.cyou CNAME .
-*.9prmr.jyl3b2lgnggvfoeezg3glo5bi6r.cyou CNAME .
 9pyn42z6d.com CNAME .
 *.9pyn42z6d.com CNAME .
 9pzoz6taf.com CNAME .
@@ -20060,6 +20058,8 @@ b677b1ad62.com CNAME .
 *.b677b1ad62.com CNAME .
 b681514051.com CNAME .
 *.b681514051.com CNAME .
+b68e278286.com CNAME .
+*.b68e278286.com CNAME .
 b69922ebf1.com CNAME .
 *.b69922ebf1.com CNAME .
 b6cb78mf.cfd CNAME .
@@ -41704,8 +41704,6 @@ ef.futuroscope.com CNAME .
 *.ef.futuroscope.com CNAME .
 ef2ktx6834mrhc.cyou CNAME .
 *.ef2ktx6834mrhc.cyou CNAME .
-ef7ab6a38f.b68e278286.com CNAME .
-*.ef7ab6a38f.b68e278286.com CNAME .
 efb25c42eb.com CNAME .
 *.efb25c42eb.com CNAME .
 efbgeebqzeqbs.space CNAME .
@@ -51816,8 +51814,6 @@ gorckvuyefwjt.site CNAME .
 *.gorckvuyefwjt.site CNAME .
 gordiusoer.com CNAME .
 *.gordiusoer.com CNAME .
-gorgedipitself.com CNAME .
-*.gorgedipitself.com CNAME .
 gorgon.youdao.com CNAME .
 *.gorgon.youdao.com CNAME .
 gori.zetapad.com CNAME .
@@ -57656,8 +57652,6 @@ ihbkqdj55.com CNAME .
 *.ihbkqdj55.com CNAME .
 ihcjfeclbdzde.site CNAME .
 *.ihcjfeclbdzde.site CNAME .
-ihclam.cn CNAME .
-*.ihclam.cn CNAME .
 ihculppauwbhc.online CNAME .
 *.ihculppauwbhc.online CNAME .
 ihhuyvugv.com CNAME .
@@ -63054,6 +63048,8 @@ jyjioxtadobac.website CNAME .
 *.jyjioxtadobac.website CNAME .
 jyjlhlfystctf.website CNAME .
 *.jyjlhlfystctf.website CNAME .
+jyl3b2lgnggvfoeezg3glo5bi6r.cyou CNAME .
+*.jyl3b2lgnggvfoeezg3glo5bi6r.cyou CNAME .
 jylwetdthhwkf.site CNAME .
 *.jylwetdthhwkf.site CNAME .
 jymqhypdvvbra.space CNAME .
@@ -67834,8 +67830,6 @@ llrcuclntbhft.space CNAME .
 *.llrcuclntbhft.space CNAME .
 llrlykvedxhxr.site CNAME .
 *.llrlykvedxhxr.site CNAME .
-lls11081ko.com CNAME .
-*.lls11081ko.com CNAME .
 lls11090ko.com CNAME .
 *.lls11090ko.com CNAME .
 lls11091ko.com CNAME .
@@ -87694,8 +87688,6 @@ pecklehydro.com CNAME .
 *.pecklehydro.com CNAME .
 pectosealvia.click CNAME .
 *.pectosealvia.click CNAME .
-peculiar93.top CNAME .
-*.peculiar93.top CNAME .
 peculiargentleman.com CNAME .
 *.peculiargentleman.com CNAME .
 peculiaritieswatcher.com CNAME .
@@ -87920,8 +87912,6 @@ perfumedsecret.com CNAME .
 *.perfumedsecret.com CNAME .
 perigshfnon.com CNAME .
 *.perigshfnon.com CNAME .
-perilastronaut.com CNAME .
-*.perilastronaut.com CNAME .
 perilousmuseumsuffer.com CNAME .
 *.perilousmuseumsuffer.com CNAME .
 perimeteravertendless.com CNAME .
