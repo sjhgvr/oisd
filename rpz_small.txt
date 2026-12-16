@@ -1,16 +1,16 @@
-; Version: 202612160217
+; Version: 202612161109
 ; Title: oisd small
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
 ; Entries: 137684
-; Last modified: 2026-12-16T02:17:36+0000
+; Last modified: 2026-12-16T11:09:38+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1797386401 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1797418802 86400 3600 604800 30
  NS localhost.
 0-02.net CNAME .
 *.0-02.net CNAME .
@@ -5362,6 +5362,8 @@ $TTL 30
 *.922f5b94e5.com CNAME .
 92481aa7b8.c381e2a877.com CNAME .
 *.92481aa7b8.c381e2a877.com CNAME .
+926aca5f98.com CNAME .
+*.926aca5f98.com CNAME .
 9278bcd966.41e67cacf7.com CNAME .
 *.9278bcd966.41e67cacf7.com CNAME .
 92a98a2163.com CNAME .
@@ -26924,8 +26926,6 @@ cdn.yld.is CNAME .
 *.cdn.yld.is CNAME .
 cdn.ynuf.aliapp.org CNAME .
 *.cdn.ynuf.aliapp.org CNAME .
-cdn.zxclan.com CNAME .
-*.cdn.zxclan.com CNAME .
 cdn1.lp.saboom.com CNAME .
 *.cdn1.lp.saboom.com CNAME .
 cdn1.memojav.com CNAME .
@@ -45894,8 +45894,6 @@ fd.bawag.at CNAME .
 *.fd.bawag.at CNAME .
 fd01ce9a02.0012e30263.com CNAME .
 *.fd01ce9a02.0012e30263.com CNAME .
-fd211e700e.926aca5f98.com CNAME .
-*.fd211e700e.926aca5f98.com CNAME .
 fd2722b11f.com CNAME .
 *.fd2722b11f.com CNAME .
 fd5237eac5.com CNAME .
@@ -137512,6 +137510,8 @@ zxcfjzube.com CNAME .
 *.zxcfjzube.com CNAME .
 zxcjijwocylga.online CNAME .
 *.zxcjijwocylga.online CNAME .
+zxclan.com CNAME .
+*.zxclan.com CNAME .
 zxcockofrx.com CNAME .
 *.zxcockofrx.com CNAME .
 zxctkcscdghws.site CNAME .
