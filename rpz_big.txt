@@ -1,16 +1,16 @@
-; Version: 202612231133
+; Version: 202612231208
 ; Title: oisd big
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
-; Entries: 435484
-; Last modified: 2026-12-23T11:33:00+0000
+; Entries: 435490
+; Last modified: 2026-12-23T12:08:02+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1798025570 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1798027201 86400 3600 604800 30
  NS localhost.
 0-0-2day.vercel.app CNAME .
 *.0-0-2day.vercel.app CNAME .
@@ -41630,6 +41630,8 @@ api.jialiangad.com CNAME .
 *.api.jialiangad.com CNAME .
 api.jietuhb.com CNAME .
 *.api.jietuhb.com CNAME .
+api.joinmassive.com CNAME .
+*.api.joinmassive.com CNAME .
 api.jsonbin.io CNAME .
 *.api.jsonbin.io CNAME .
 api.jsonstorage.net CNAME .
@@ -158290,6 +158292,8 @@ genybets.fr CNAME .
 *.genybets.fr CNAME .
 geo-fort.ru CNAME .
 *.geo-fort.ru CNAME .
+geo-network.joinmassive.com CNAME .
+*.geo-network.joinmassive.com CNAME .
 geo.adobe.com CNAME .
 *.geo.adobe.com CNAME .
 geo.agentenforce.com CNAME .
@@ -252486,6 +252490,8 @@ network-jpn.com CNAME .
 *.network-jpn.com CNAME .
 network-uniswap.web.app CNAME .
 *.network-uniswap.web.app CNAME .
+network.joinmassive.com CNAME .
+*.network.joinmassive.com CNAME .
 network.rip CNAME .
 *.network.rip CNAME .
 network.toothlessapp.com CNAME .
