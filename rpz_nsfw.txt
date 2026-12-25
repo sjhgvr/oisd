@@ -1,16 +1,16 @@
-; Version: 202612251858
+; Version: 202612251955
 ; Title: oisd nsfw
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
-; Entries: 1015062
-; Last modified: 2026-12-25T18:58:50+0000
+; Entries: 1015262
+; Last modified: 2026-12-25T19:55:55+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1798221601 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1798225203 86400 3600 604800 30
  NS localhost.
 0-3353djb.garden CNAME .
 *.0-3353djb.garden CNAME .
@@ -70,6 +70,8 @@ $TTL 30
 *.0000s.vip CNAME .
 0000tk.com CNAME .
 *.0000tk.com CNAME .
+0000w.vip CNAME .
+*.0000w.vip CNAME .
 0000xxx.com CNAME .
 *.0000xxx.com CNAME .
 00011.cyou CNAME .
@@ -412,6 +414,8 @@ $TTL 30
 *.00lc.com CNAME .
 00mg.top CNAME .
 *.00mg.top CNAME .
+00mmm.vip CNAME .
+*.00mmm.vip CNAME .
 00nbkwj.garden CNAME .
 *.00nbkwj.garden CNAME .
 00nnn.vip CNAME .
@@ -2576,6 +2580,8 @@ $TTL 30
 *.0c5.zjmyjirmg.cc CNAME .
 0c6oozvd.yachts CNAME .
 *.0c6oozvd.yachts CNAME .
+0c9x7bd.cn CNAME .
+*.0c9x7bd.cn CNAME .
 0cams.com CNAME .
 *.0cams.com CNAME .
 0cayyh.garden CNAME .
@@ -2818,6 +2824,8 @@ $TTL 30
 *.0m1p9x2.cyou CNAME .
 0m4xps3g.cyou CNAME .
 *.0m4xps3g.cyou CNAME .
+0m8c2tl.cn CNAME .
+*.0m8c2tl.cn CNAME .
 0me0u5n.garden CNAME .
 *.0me0u5n.garden CNAME .
 0mr5oq.lol CNAME .
@@ -2888,6 +2896,8 @@ $TTL 30
 *.0p0nj7.lol CNAME .
 0p6isa.garden CNAME .
 *.0p6isa.garden CNAME .
+0p7k9gn.cn CNAME .
+*.0p7k9gn.cn CNAME .
 0peoiu.garden CNAME .
 *.0peoiu.garden CNAME .
 0po.xyz CNAME .
@@ -3074,6 +3084,8 @@ $TTL 30
 *.0v2c3s.lol CNAME .
 0v5b2vv.garden CNAME .
 *.0v5b2vv.garden CNAME .
+0v6n3sl.cn CNAME .
+*.0v6n3sl.cn CNAME .
 0v6r2a.garden CNAME .
 *.0v6r2a.garden CNAME .
 0vc61yp.cyou CNAME .
@@ -3104,6 +3116,8 @@ $TTL 30
 *.0w19xw.garden CNAME .
 0w1iiw.garden CNAME .
 *.0w1iiw.garden CNAME .
+0w1y6hj.cn CNAME .
+*.0w1y6hj.cn CNAME .
 0w32o2mi.cyou CNAME .
 *.0w32o2mi.cyou CNAME .
 0w8.cn CNAME .
@@ -4614,6 +4628,8 @@ $TTL 30
 *.111944.com CNAME .
 111980.com CNAME .
 *.111980.com CNAME .
+11199.cyou CNAME .
+*.11199.cyou CNAME .
 111av1.com CNAME .
 *.111av1.com CNAME .
 111av2.com CNAME .
@@ -9688,6 +9704,8 @@ $TTL 30
 *.1a1sex.com CNAME .
 1a2a3a.cc CNAME .
 *.1a2a3a.cc CNAME .
+1a9p6sf.cn CNAME .
+*.1a9p6sf.cn CNAME .
 1aa79i.garden CNAME .
 *.1aa79i.garden CNAME .
 1aaac.com.cn CNAME .
@@ -10050,6 +10068,8 @@ $TTL 30
 *.1e58.com CNAME .
 1e5aba.garden CNAME .
 *.1e5aba.garden CNAME .
+1e6z6gv.cn CNAME .
+*.1e6z6gv.cn CNAME .
 1ebpy64.garden CNAME .
 *.1ebpy64.garden CNAME .
 1ebyt.com CNAME .
@@ -10172,6 +10192,8 @@ $TTL 30
 *.1g2g3g.com CNAME .
 1g3hsfzu.autos CNAME .
 *.1g3hsfzu.autos CNAME .
+1g8q1uh.cn CNAME .
+*.1g8q1uh.cn CNAME .
 1g8s.com CNAME .
 *.1g8s.com CNAME .
 1g96.top CNAME .
@@ -10658,8 +10680,12 @@ $TTL 30
 *.1n1o.cn CNAME .
 1n3m1f.lol CNAME .
 *.1n3m1f.lol CNAME .
+1n3q8ug.cn CNAME .
+*.1n3q8ug.cn CNAME .
 1n5oup.lol CNAME .
 *.1n5oup.lol CNAME .
+1n5y3er.cn CNAME .
+*.1n5y3er.cn CNAME .
 1n66.top CNAME .
 *.1n66.top CNAME .
 1na6dk.garden CNAME .
@@ -11402,6 +11428,8 @@ $TTL 30
 *.1u2u3u.com CNAME .
 1u8onmw.garden CNAME .
 *.1u8onmw.garden CNAME .
+1u9u0dz.cn CNAME .
+*.1u9u0dz.cn CNAME .
 1ufabet94.com CNAME .
 *.1ufabet94.com CNAME .
 1uhcgm.garden CNAME .
@@ -11546,6 +11574,8 @@ $TTL 30
 *.1x1.design CNAME .
 1x1px.com CNAME .
 *.1x1px.com CNAME .
+1x1w1se.cn CNAME .
+*.1x1w1se.cn CNAME .
 1x1x.mom CNAME .
 *.1x1x.mom CNAME .
 1x2k.com CNAME .
@@ -13038,6 +13068,8 @@ $TTL 30
 *.226vb.com CNAME .
 226xe.com CNAME .
 *.226xe.com CNAME .
+22777.cyou CNAME .
+*.22777.cyou CNAME .
 2277xxx.com CNAME .
 *.2277xxx.com CNAME .
 227cfd275f68.com CNAME .
@@ -16090,6 +16122,8 @@ $TTL 30
 *.2d-box.net CNAME .
 2d-ero.com CNAME .
 *.2d-ero.com CNAME .
+2d0y9ef.cn CNAME .
+*.2d0y9ef.cn CNAME .
 2d1x3l.lol CNAME .
 *.2d1x3l.lol CNAME .
 2d257bj.garden CNAME .
@@ -16142,6 +16176,8 @@ $TTL 30
 *.2dx3d.com CNAME .
 2e10b6.garden CNAME .
 *.2e10b6.garden CNAME .
+2e1p5tg.cn CNAME .
+*.2e1p5tg.cn CNAME .
 2e28zh.lol CNAME .
 *.2e28zh.lol CNAME .
 2e29d.qidcqlw.cc CNAME .
@@ -16244,6 +16280,8 @@ $TTL 30
 *.2fqvtj.cyou CNAME .
 2fsex.com CNAME .
 *.2fsex.com CNAME .
+2g0j0te.cn CNAME .
+*.2g0j0te.cn CNAME .
 2g59.top CNAME .
 *.2g59.top CNAME .
 2g7vpo.garden CNAME .
@@ -16644,6 +16682,8 @@ $TTL 30
 *.2mz9b.cn CNAME .
 2n26.top CNAME .
 *.2n26.top CNAME .
+2n4b3qt.cn CNAME .
+*.2n4b3qt.cn CNAME .
 2n5c.com CNAME .
 *.2n5c.com CNAME .
 2n606.com CNAME .
@@ -16786,6 +16826,8 @@ $TTL 30
 *.2q0cle.cyou CNAME .
 2q0cle.shop CNAME .
 *.2q0cle.shop CNAME .
+2q0h3ax.cn CNAME .
+*.2q0h3ax.cn CNAME .
 2q7d7qv.cyou CNAME .
 *.2q7d7qv.cyou CNAME .
 2qazas.garden CNAME .
@@ -16816,6 +16858,8 @@ $TTL 30
 *.2qz4y4.cc CNAME .
 2r1xtqm.cn CNAME .
 *.2r1xtqm.cn CNAME .
+2r4i7xe.cn CNAME .
+*.2r4i7xe.cn CNAME .
 2r4yxl.garden CNAME .
 *.2r4yxl.garden CNAME .
 2r750g.garden CNAME .
@@ -18920,6 +18964,8 @@ $TTL 30
 *.33mmm.vip CNAME .
 33mw.com CNAME .
 *.33mw.com CNAME .
+33nnn.vip CNAME .
+*.33nnn.vip CNAME .
 33ok.club CNAME .
 *.33ok.club CNAME .
 33oy.com CNAME .
@@ -21322,12 +21368,18 @@ $TTL 30
 *.3b2b80b5bb40.com CNAME .
 3b2dlacm.boats CNAME .
 *.3b2dlacm.boats CNAME .
+3b2i7vd.cn CNAME .
+*.3b2i7vd.cn CNAME .
 3b331x6.garden CNAME .
 *.3b331x6.garden CNAME .
 3b4buu.lol CNAME .
 *.3b4buu.lol CNAME .
+3b4u8pj.cn CNAME .
+*.3b4u8pj.cn CNAME .
 3b5f5v.lol CNAME .
 *.3b5f5v.lol CNAME .
+3b5x1wx.cn CNAME .
+*.3b5x1wx.cn CNAME .
 3b64llr.garden CNAME .
 *.3b64llr.garden CNAME .
 3b6wv6--o.garden CNAME .
@@ -21370,12 +21422,16 @@ $TTL 30
 *.3c59.top CNAME .
 3c5g6.com CNAME .
 *.3c5g6.com CNAME .
+3c7c3qj.cn CNAME .
+*.3c7c3qj.cn CNAME .
 3c8b7.com CNAME .
 *.3c8b7.com CNAME .
 3c8c9.com CNAME .
 *.3c8c9.com CNAME .
 3c8w9d.garden CNAME .
 *.3c8w9d.garden CNAME .
+3c9y5to.cn CNAME .
+*.3c9y5to.cn CNAME .
 3call-sexx.pages.dev CNAME .
 *.3call-sexx.pages.dev CNAME .
 3cams.com CNAME .
@@ -21506,6 +21562,8 @@ $TTL 30
 *.3d3d3d.net CNAME .
 3d3ha7.garden CNAME .
 *.3d3ha7.garden CNAME .
+3d3l8ln.cn CNAME .
+*.3d3l8ln.cn CNAME .
 3d3s5c.lol CNAME .
 *.3d3s5c.lol CNAME .
 3d4uxj.garden CNAME .
@@ -22494,6 +22552,8 @@ $TTL 30
 *.3jx1ev.vip CNAME .
 3jxprv.garden CNAME .
 *.3jxprv.garden CNAME .
+3k0n6aq.cn CNAME .
+*.3k0n6aq.cn CNAME .
 3k0p5z.lol CNAME .
 *.3k0p5z.lol CNAME .
 3k2gi9.lol CNAME .
@@ -22506,6 +22566,8 @@ $TTL 30
 *.3k7168.garden CNAME .
 3k79.top CNAME .
 *.3k79.top CNAME .
+3k7o8bh.cn CNAME .
+*.3k7o8bh.cn CNAME .
 3kacm6a9.yachts CNAME .
 *.3kacm6a9.yachts CNAME .
 3kav.cc CNAME .
@@ -22808,6 +22870,8 @@ $TTL 30
 *.3pz61.com CNAME .
 3q0vzkp.cn CNAME .
 *.3q0vzkp.cn CNAME .
+3q3g7da.cn CNAME .
+*.3q3g7da.cn CNAME .
 3q3qtg.cfd CNAME .
 *.3q3qtg.cfd CNAME .
 3q53.top CNAME .
@@ -22820,6 +22884,8 @@ $TTL 30
 *.3q6mq4j.garden CNAME .
 3q6xol7.garden CNAME .
 *.3q6xol7.garden CNAME .
+3q9x6pg.cn CNAME .
+*.3q9x6pg.cn CNAME .
 3qfdc1q.asia CNAME .
 *.3qfdc1q.asia CNAME .
 3qhyrf.cfd CNAME .
@@ -23082,6 +23148,8 @@ $TTL 30
 *.3v4.xyz CNAME .
 3v5h.com CNAME .
 *.3v5h.com CNAME .
+3v5k2je.cn CNAME .
+*.3v5k2je.cn CNAME .
 3v619u.garden CNAME .
 *.3v619u.garden CNAME .
 3v6hlp1.garden CNAME .
@@ -24390,6 +24458,8 @@ $TTL 30
 *.444.run CNAME .
 44400.cyou CNAME .
 *.44400.cyou CNAME .
+44411.cyou CNAME .
+*.44411.cyou CNAME .
 444133.com CNAME .
 *.444133.com CNAME .
 444148.com CNAME .
@@ -26154,6 +26224,10 @@ $TTL 30
 *.4d1292lq.yachts CNAME .
 4d3bwb.garden CNAME .
 *.4d3bwb.garden CNAME .
+4d4i5nu.cn CNAME .
+*.4d4i5nu.cn CNAME .
+4d5b4di.cn CNAME .
+*.4d5b4di.cn CNAME .
 4d7fef.garden CNAME .
 *.4d7fef.garden CNAME .
 4daitop.cc CNAME .
@@ -26278,6 +26352,8 @@ $TTL 30
 *.4f6.yflveudu.cc CNAME .
 4f7f4.pcbnfsrh.cc CNAME .
 *.4f7f4.pcbnfsrh.cc CNAME .
+4f8a6kq.cn CNAME .
+*.4f8a6kq.cn CNAME .
 4f8kq5.garden CNAME .
 *.4f8kq5.garden CNAME .
 4faa7ju8.boats CNAME .
@@ -26342,6 +26418,8 @@ $TTL 30
 *.4g0.cc CNAME .
 4g09q.com.cn CNAME .
 *.4g09q.com.cn CNAME .
+4g2o3ks.cn CNAME .
+*.4g2o3ks.cn CNAME .
 4g4w9l.cn CNAME .
 *.4g4w9l.cn CNAME .
 4g62oz.cn CNAME .
@@ -26988,6 +27066,8 @@ $TTL 30
 *.4k2.me CNAME .
 4k2.one CNAME .
 *.4k2.one CNAME .
+4k2e7hm.cn CNAME .
+*.4k2e7hm.cn CNAME .
 4k49n8dx.boats CNAME .
 *.4k49n8dx.boats CNAME .
 4k5.xyz CNAME .
@@ -27662,6 +27742,8 @@ $TTL 30
 *.4r5.xyz CNAME .
 4r6y0g.lol CNAME .
 *.4r6y0g.lol CNAME .
+4r7z4md.cn CNAME .
+*.4r7z4md.cn CNAME .
 4rapid1.net CNAME .
 *.4rapid1.net CNAME .
 4rc.com.cn CNAME .
@@ -27956,6 +28038,8 @@ $TTL 30
 *.4x0p9nz.cn CNAME .
 4x1.xyz CNAME .
 *.4x1.xyz CNAME .
+4x1r8xt.cn CNAME .
+*.4x1r8xt.cn CNAME .
 4x1zgr.lol CNAME .
 *.4x1zgr.lol CNAME .
 4x2.top CNAME .
@@ -31474,6 +31558,8 @@ $TTL 30
 *.555147.com CNAME .
 555280.com CNAME .
 *.555280.com CNAME .
+55533.cyou CNAME .
+*.55533.cyou CNAME .
 55544.cyou CNAME .
 *.55544.cyou CNAME .
 555477.com CNAME .
@@ -33048,6 +33134,10 @@ $TTL 30
 *.59y91qr1.yachts CNAME .
 5a1b020fe688.com CNAME .
 *.5a1b020fe688.com CNAME .
+5a3h4dc.cn CNAME .
+*.5a3h4dc.cn CNAME .
+5a3l3we.cn CNAME .
+*.5a3l3we.cn CNAME .
 5a69.rdihqunj.cc CNAME .
 *.5a69.rdihqunj.cc CNAME .
 5a6a7a.com CNAME .
@@ -33208,6 +33298,8 @@ $TTL 30
 *.5d72.top CNAME .
 5d7891s.garden CNAME .
 *.5d7891s.garden CNAME .
+5d7k8jy.cn CNAME .
+*.5d7k8jy.cn CNAME .
 5d8.uujulce.cc CNAME .
 *.5d8.uujulce.cc CNAME .
 5d8d.com CNAME .
@@ -33436,6 +33528,8 @@ $TTL 30
 *.5hz373.pro CNAME .
 5i-7j0qdc.garden CNAME .
 *.5i-7j0qdc.garden CNAME .
+5i0k6ur.cn CNAME .
+*.5i0k6ur.cn CNAME .
 5iadv61.garden CNAME .
 *.5iadv61.garden CNAME .
 5iav.com CNAME .
@@ -33572,6 +33666,8 @@ $TTL 30
 *.5ky3.com CNAME .
 5l0g5n.garden CNAME .
 *.5l0g5n.garden CNAME .
+5l2a0po.cn CNAME .
+*.5l2a0po.cn CNAME .
 5l2y2e.lol CNAME .
 *.5l2y2e.lol CNAME .
 5l5j51.pro CNAME .
@@ -33610,6 +33706,8 @@ $TTL 30
 *.5m1m.com CNAME .
 5m46.top CNAME .
 *.5m46.top CNAME .
+5m5y0er.cn CNAME .
+*.5m5y0er.cn CNAME .
 5m6ck0.garden CNAME .
 *.5m6ck0.garden CNAME .
 5m8g7vq.garden CNAME .
@@ -33680,6 +33778,8 @@ $TTL 30
 *.5n1aigf.cyou CNAME .
 5n2e62zn.yachts CNAME .
 *.5n2e62zn.yachts CNAME .
+5n4f5gy.cn CNAME .
+*.5n4f5gy.cn CNAME .
 5n555.com CNAME .
 *.5n555.com CNAME .
 5n7zj.pro CNAME .
@@ -34034,6 +34134,8 @@ $TTL 30
 *.5u26.top CNAME .
 5u28.top CNAME .
 *.5u28.top CNAME .
+5u3q1ze.cn CNAME .
+*.5u3q1ze.cn CNAME .
 5u4l0hb.garden CNAME .
 *.5u4l0hb.garden CNAME .
 5uba.com CNAME .
@@ -34082,6 +34184,8 @@ $TTL 30
 *.5v1jzfv.garden CNAME .
 5v2n16.asia CNAME .
 *.5v2n16.asia CNAME .
+5v3q7zk.cn CNAME .
+*.5v3q7zk.cn CNAME .
 5v48.top CNAME .
 *.5v48.top CNAME .
 5v51.cn CNAME .
@@ -37190,6 +37294,8 @@ $TTL 30
 *.6aynh.com CNAME .
 6b15uf.lol CNAME .
 *.6b15uf.lol CNAME .
+6b1g5ch.cn CNAME .
+*.6b1g5ch.cn CNAME .
 6b8njoe.garden CNAME .
 *.6b8njoe.garden CNAME .
 6b9vkj.garden CNAME .
@@ -37230,6 +37336,8 @@ $TTL 30
 *.6byi9.com CNAME .
 6bypii.garden CNAME .
 *.6bypii.garden CNAME .
+6c2j0za.cn CNAME .
+*.6c2j0za.cn CNAME .
 6caiay9p.cyou CNAME .
 *.6caiay9p.cyou CNAME .
 6call-sexx.pages.dev CNAME .
@@ -37378,6 +37486,8 @@ $TTL 30
 *.6f.pics CNAME .
 6f0vm.cn CNAME .
 *.6f0vm.cn CNAME .
+6f1r0tl.cn CNAME .
+*.6f1r0tl.cn CNAME .
 6f3yme.garden CNAME .
 *.6f3yme.garden CNAME .
 6f4l2sv.cn CNAME .
@@ -37568,6 +37678,8 @@ $TTL 30
 *.6k.pics CNAME .
 6k2.xyz CNAME .
 *.6k2.xyz CNAME .
+6k2v3dr.cn CNAME .
+*.6k2v3dr.cn CNAME .
 6k3ukc.garden CNAME .
 *.6k3ukc.garden CNAME .
 6k7a.com CNAME .
@@ -37614,6 +37726,8 @@ $TTL 30
 *.6l0p.cn CNAME .
 6l5jjm.garden CNAME .
 *.6l5jjm.garden CNAME .
+6l7i2sv.cn CNAME .
+*.6l7i2sv.cn CNAME .
 6laolang.com CNAME .
 *.6laolang.com CNAME .
 6lbr37.lol CNAME .
@@ -37644,12 +37758,16 @@ $TTL 30
 *.6m1u92.garden CNAME .
 6m20.com CNAME .
 *.6m20.com CNAME .
+6m4s4zr.cn CNAME .
+*.6m4s4zr.cn CNAME .
 6m720video.com CNAME .
 *.6m720video.com CNAME .
 6m7ook.garden CNAME .
 *.6m7ook.garden CNAME .
 6m83.top CNAME .
 *.6m83.top CNAME .
+6m9b2so.cn CNAME .
+*.6m9b2so.cn CNAME .
 6machine.com CNAME .
 *.6machine.com CNAME .
 6maoat.com CNAME .
@@ -37692,6 +37810,8 @@ $TTL 30
 *.6mvkm7.garden CNAME .
 6n-z5tmtx.garden CNAME .
 *.6n-z5tmtx.garden CNAME .
+6n2s7yk.cn CNAME .
+*.6n2s7yk.cn CNAME .
 6n2tos.garden CNAME .
 *.6n2tos.garden CNAME .
 6n6ehnj6pp.cn CNAME .
@@ -37760,6 +37880,8 @@ $TTL 30
 *.6oux42.garden CNAME .
 6p3cvr.garden CNAME .
 *.6p3cvr.garden CNAME .
+6p4x1wt.cn CNAME .
+*.6p4x1wt.cn CNAME .
 6p57.top CNAME .
 *.6p57.top CNAME .
 6phone.net CNAME .
@@ -38104,6 +38226,8 @@ $TTL 30
 *.6x4ibs7.garden CNAME .
 6x6y.blogspot.com CNAME .
 *.6x6y.blogspot.com CNAME .
+6x9u5xm.cn CNAME .
+*.6x9u5xm.cn CNAME .
 6xd6.top CNAME .
 *.6xd6.top CNAME .
 6xdadb1ii.garden CNAME .
@@ -38168,10 +38292,14 @@ $TTL 30
 *.6yzap0jpq.garden CNAME .
 6z20ai.garden CNAME .
 *.6z20ai.garden CNAME .
+6z6q3py.cn CNAME .
+*.6z6q3py.cn CNAME .
 6z6r42y.garden CNAME .
 *.6z6r42y.garden CNAME .
 6z6y.cc CNAME .
 *.6z6y.cc CNAME .
+6z9d0vr.cn CNAME .
+*.6z9d0vr.cn CNAME .
 6zblapwo.cyou CNAME .
 *.6zblapwo.cyou CNAME .
 6zentrale.at CNAME .
@@ -41264,6 +41392,8 @@ $TTL 30
 *.7f4qm.com CNAME .
 7f5bcc.cfd CNAME .
 *.7f5bcc.cfd CNAME .
+7f5q3nm.cn CNAME .
+*.7f5q3nm.cn CNAME .
 7faw1x.garden CNAME .
 *.7faw1x.garden CNAME .
 7fb.pixhltsku.cc CNAME .
@@ -41338,6 +41468,8 @@ $TTL 30
 *.7h7q.com CNAME .
 7h88b0o.garden CNAME .
 *.7h88b0o.garden CNAME .
+7h8c0tu.cn CNAME .
+*.7h8c0tu.cn CNAME .
 7h91.top CNAME .
 *.7h91.top CNAME .
 7h9u.com CNAME .
@@ -41390,6 +41522,8 @@ $TTL 30
 *.7i6wawg.garden CNAME .
 7i7q75.cn CNAME .
 *.7i7q75.cn CNAME .
+7i8k9up.cn CNAME .
+*.7i8k9up.cn CNAME .
 7i99td.garden CNAME .
 *.7i99td.garden CNAME .
 7i9azp3o.cyou CNAME .
@@ -41508,6 +41642,8 @@ $TTL 30
 *.7m348c.garden CNAME .
 7m46d38.garden CNAME .
 *.7m46d38.garden CNAME .
+7m8c0ze.cn CNAME .
+*.7m8c0ze.cn CNAME .
 7m8n8.com CNAME .
 *.7m8n8.com CNAME .
 7maia.com CNAME .
@@ -41574,6 +41710,8 @@ $TTL 30
 *.7n62.top CNAME .
 7n9j2.cn CNAME .
 *.7n9j2.cn CNAME .
+7n9v3kf.cn CNAME .
+*.7n9v3kf.cn CNAME .
 7nazykvh1.garden CNAME .
 *.7nazykvh1.garden CNAME .
 7ncjxu.garden CNAME .
@@ -41690,6 +41828,8 @@ $TTL 30
 *.7pz55.com CNAME .
 7pz61.com CNAME .
 *.7pz61.com CNAME .
+7q4x7yz.cn CNAME .
+*.7q4x7yz.cn CNAME .
 7q56.top CNAME .
 *.7q56.top CNAME .
 7q9fbh.garden CNAME .
@@ -41932,6 +42072,8 @@ $TTL 30
 *.7u58muz.garden CNAME .
 7u5xau3.garden CNAME .
 *.7u5xau3.garden CNAME .
+7u6q0yx.cn CNAME .
+*.7u6q0yx.cn CNAME .
 7ub8k.com CNAME .
 *.7ub8k.com CNAME .
 7ubybjf.garden CNAME .
@@ -43984,6 +44126,8 @@ $TTL 30
 *.8881067.xyz CNAME .
 8881068.xyz CNAME .
 *.8881068.xyz CNAME .
+88811.cyou CNAME .
+*.88811.cyou CNAME .
 888142.xyz CNAME .
 *.888142.xyz CNAME .
 888143.xyz CNAME .
@@ -44786,6 +44930,8 @@ $TTL 30
 *.8b0prh.garden CNAME .
 8b3m9g.garden CNAME .
 *.8b3m9g.garden CNAME .
+8b5t1lq.cn CNAME .
+*.8b5t1lq.cn CNAME .
 8b6m32.garden CNAME .
 *.8b6m32.garden CNAME .
 8b73.gyrxoluo.cc CNAME .
@@ -44904,10 +45050,14 @@ $TTL 30
 *.8d3qs9.garden CNAME .
 8d45.top CNAME .
 *.8d45.top CNAME .
+8d6b6jz.cn CNAME .
+*.8d6b6jz.cn CNAME .
 8d7t.com CNAME .
 *.8d7t.com CNAME .
 8d99.com CNAME .
 *.8d99.com CNAME .
+8d9a0iv.cn CNAME .
+*.8d9a0iv.cn CNAME .
 8d9tus.garden CNAME .
 *.8d9tus.garden CNAME .
 8day.icu CNAME .
@@ -44996,6 +45146,8 @@ $TTL 30
 *.8g0pckw.garden CNAME .
 8g2der.lol CNAME .
 *.8g2der.lol CNAME .
+8g2o4tb.cn CNAME .
+*.8g2o4tb.cn CNAME .
 8g7arqh.garden CNAME .
 *.8g7arqh.garden CNAME .
 8g8dcg.cfd CNAME .
@@ -45034,6 +45186,8 @@ $TTL 30
 *.8h1iq5.lol CNAME .
 8h3fqn.garden CNAME .
 *.8h3fqn.garden CNAME .
+8h3u7lw.cn CNAME .
+*.8h3u7lw.cn CNAME .
 8h5i0k.cfd CNAME .
 *.8h5i0k.cfd CNAME .
 8h5i0k.cyou CNAME .
@@ -45084,6 +45238,8 @@ $TTL 30
 *.8hyxjc.top CNAME .
 8i2x77.garden CNAME .
 *.8i2x77.garden CNAME .
+8i7p9tq.cn CNAME .
+*.8i7p9tq.cn CNAME .
 8icpp.com CNAME .
 *.8icpp.com CNAME .
 8idindo.bond CNAME .
@@ -45270,6 +45426,8 @@ $TTL 30
 *.8m2386.cc CNAME .
 8m26x68.garden CNAME .
 *.8m26x68.garden CNAME .
+8m2k3xe.cn CNAME .
+*.8m2k3xe.cn CNAME .
 8m54kplf.yachts CNAME .
 *.8m54kplf.yachts CNAME .
 8m9.xyz CNAME .
@@ -45328,6 +45486,8 @@ $TTL 30
 *.8n15.top CNAME .
 8n2kwr.garden CNAME .
 *.8n2kwr.garden CNAME .
+8n2v5vn.cn CNAME .
+*.8n2v5vn.cn CNAME .
 8n4s.cn CNAME .
 *.8n4s.cn CNAME .
 8n58.top CNAME .
@@ -45454,6 +45614,8 @@ $TTL 30
 *.8q0tas.garden CNAME .
 8q2pd.cn CNAME .
 *.8q2pd.cn CNAME .
+8q3d4fz.cn CNAME .
+*.8q3d4fz.cn CNAME .
 8q4.xyz CNAME .
 *.8q4.xyz CNAME .
 8q71sv.garden CNAME .
@@ -45514,8 +45676,12 @@ $TTL 30
 *.8s0mo.pro CNAME .
 8s1.xyz CNAME .
 *.8s1.xyz CNAME .
+8s3j7va.cn CNAME .
+*.8s3j7va.cn CNAME .
 8s42.com CNAME .
 *.8s42.com CNAME .
+8s4h6wj.cn CNAME .
+*.8s4h6wj.cn CNAME .
 8s67.top CNAME .
 *.8s67.top CNAME .
 8s7.xyz CNAME .
@@ -45558,6 +45724,8 @@ $TTL 30
 *.8sxx.com CNAME .
 8t3.top CNAME .
 *.8t3.top CNAME .
+8t4l1uu.cn CNAME .
+*.8t4l1uu.cn CNAME .
 8t5d0b.garden CNAME .
 *.8t5d0b.garden CNAME .
 8t7-xrlcr.garden CNAME .
@@ -45756,6 +45924,8 @@ $TTL 30
 *.8x7fqfb5z.cn CNAME .
 8x7rp.xyz CNAME .
 *.8x7rp.xyz CNAME .
+8x7v6ie.cn CNAME .
+*.8x7v6ie.cn CNAME .
 8x8.website CNAME .
 *.8x8.website CNAME .
 8x89.top CNAME .
@@ -50974,6 +51144,8 @@ $TTL 30
 *.96569.com.cn CNAME .
 9658888.com CNAME .
 *.9658888.com CNAME .
+96591111.top CNAME .
+*.96591111.top CNAME .
 965jj.com CNAME .
 *.965jj.com CNAME .
 965nn.com CNAME .
@@ -52540,6 +52712,8 @@ $TTL 30
 *.9b7fb.pro CNAME .
 9b7jil.garden CNAME .
 *.9b7jil.garden CNAME .
+9b8f6sx.cn CNAME .
+*.9b8f6sx.cn CNAME .
 9b9.net CNAME .
 *.9b9.net CNAME .
 9baac.kibsbvpft.cc CNAME .
@@ -52588,6 +52762,8 @@ $TTL 30
 *.9c4.xyz CNAME .
 9c687y7.garden CNAME .
 *.9c687y7.garden CNAME .
+9c6f1fb.cn CNAME .
+*.9c6f1fb.cn CNAME .
 9c8ysr.garden CNAME .
 *.9c8ysr.garden CNAME .
 9c97.top CNAME .
@@ -52860,6 +53036,8 @@ $TTL 30
 *.9i.pics CNAME .
 9i5jca.garden CNAME .
 *.9i5jca.garden CNAME .
+9i7u0ko.cn CNAME .
+*.9i7u0ko.cn CNAME .
 9i9ij2.garden CNAME .
 *.9i9ij2.garden CNAME .
 9idanai.cc CNAME .
@@ -53040,6 +53218,8 @@ $TTL 30
 *.9lvgdm.garden CNAME .
 9lyvzcatering.com CNAME .
 *.9lyvzcatering.com CNAME .
+9m1b6at.cn CNAME .
+*.9m1b6at.cn CNAME .
 9m6m2.com CNAME .
 *.9m6m2.com CNAME .
 9maobk.com CNAME .
@@ -53092,6 +53272,8 @@ $TTL 30
 *.9ny1cz.garden CNAME .
 9o0.xyz CNAME .
 *.9o0.xyz CNAME .
+9o1s7ai.cn CNAME .
+*.9o1s7ai.cn CNAME .
 9o2qn0t1.cyou CNAME .
 *.9o2qn0t1.cyou CNAME .
 9o3.cc CNAME .
@@ -53124,6 +53306,8 @@ $TTL 30
 *.9p0di6kt.yachts CNAME .
 9p29.top CNAME .
 *.9p29.top CNAME .
+9p2u4ov.cn CNAME .
+*.9p2u4ov.cn CNAME .
 9p36.top CNAME .
 *.9p36.top CNAME .
 9p7pm9.garden CNAME .
@@ -53220,6 +53404,8 @@ $TTL 30
 *.9q2bo7.garden CNAME .
 9q2ht.com CNAME .
 *.9q2ht.com CNAME .
+9q4n7yu.cn CNAME .
+*.9q4n7yu.cn CNAME .
 9qayjb7mr.garden CNAME .
 *.9qayjb7mr.garden CNAME .
 9qb0p.asia CNAME .
@@ -53374,6 +53560,8 @@ $TTL 30
 *.9t4re5.garden CNAME .
 9t6.xyz CNAME .
 *.9t6.xyz CNAME .
+9t6k0cu.cn CNAME .
+*.9t6k0cu.cn CNAME .
 9t9h1.pro CNAME .
 *.9t9h1.pro CNAME .
 9t9w8cd.cn CNAME .
@@ -53432,6 +53620,8 @@ $TTL 30
 *.9u45.top CNAME .
 9u6iid.garden CNAME .
 *.9u6iid.garden CNAME .
+9u8h5kc.cn CNAME .
+*.9u8h5kc.cn CNAME .
 9u927qr.garden CNAME .
 *.9u927qr.garden CNAME .
 9uaqbr.cfd CNAME .
@@ -263330,6 +263520,8 @@ drawnudes.net CNAME .
 *.drawnudes.net CNAME .
 drawnxxxgems.blogspot.com CNAME .
 *.drawnxxxgems.blogspot.com CNAME .
+drawthedale.top CNAME .
+*.drawthedale.top CNAME .
 drawxxxvideos.com CNAME .
 *.drawxxxvideos.com CNAME .
 drb618.sbs CNAME .
@@ -375956,6 +376148,8 @@ gong-nai.com CNAME .
 *.gong-nai.com CNAME .
 gongdingiot.com CNAME .
 *.gongdingiot.com CNAME .
+gonggeng10.top CNAME .
+*.gonggeng10.top CNAME .
 gonggongchangjing.sbs CNAME .
 *.gonggongchangjing.sbs CNAME .
 gonggongqichedegushi2.cn CNAME .
@@ -538054,6 +538248,8 @@ lucky-teens.blogspot.com CNAME .
 *.lucky-teens.blogspot.com CNAME .
 lucky101app.pk CNAME .
 *.lucky101app.pk CNAME .
+lucky539.top CNAME .
+*.lucky539.top CNAME .
 lucky555.vip CNAME .
 *.lucky555.vip CNAME .
 lucky76au.live CNAME .
@@ -757758,6 +757954,8 @@ saz932.sbs CNAME .
 *.saz932.sbs CNAME .
 sazcyqz.com.cn CNAME .
 *.sazcyqz.com.cn CNAME .
+sazhua.com CNAME .
+*.sazhua.com CNAME .
 sazoweha.shop CNAME .
 *.sazoweha.shop CNAME .
 sazuzu.com CNAME .
@@ -968098,6 +968296,8 @@ xrxx1.com CNAME .
 *.xrxx1.com CNAME .
 xrxx2.com CNAME .
 *.xrxx2.com CNAME .
+xrxx3.com CNAME .
+*.xrxx3.com CNAME .
 xrybx.com CNAME .
 *.xrybx.com CNAME .
 xryljg.com CNAME .
