@@ -1,16 +1,16 @@
-; Version: 202612261007
+; Version: 202612261128
 ; Title: oisd nsfw
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
-; Entries: 1013490
-; Last modified: 2026-12-26T10:07:22+0000
+; Entries: 1013488
+; Last modified: 2026-12-26T11:28:36+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1798275602 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1798284483 86400 3600 604800 30
  NS localhost.
 0-3353djb.garden CNAME .
 *.0-3353djb.garden CNAME .
@@ -267406,8 +267406,6 @@ duovisio.com CNAME .
 *.duovisio.com CNAME .
 duoyd.com CNAME .
 *.duoyd.com CNAME .
-duoyi-shanghai.com CNAME .
-*.duoyi-shanghai.com CNAME .
 duoyiting.com CNAME .
 *.duoyiting.com CNAME .
 duoyoumikf.cn CNAME .
