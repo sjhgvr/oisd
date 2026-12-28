@@ -1,16 +1,16 @@
-; Version: 202612281039
+; Version: 202612281212
 ; Title: oisd nsfw_small
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
-; Entries: 35830
-; Last modified: 2026-12-28T10:39:43+0000
+; Entries: 35832
+; Last modified: 2026-12-28T12:12:21+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1798448402 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1798455602 86400 3600 604800 30
  NS localhost.
 0001xhamster.com CNAME .
 *.0001xhamster.com CNAME .
@@ -17228,6 +17228,8 @@ leakporner.org CNAME .
 *.leakporner.org CNAME .
 leakporntubi.net CNAME .
 *.leakporntubi.net CNAME .
+leaks.gallery CNAME .
+*.leaks.gallery CNAME .
 leaks4fap.com CNAME .
 *.leaks4fap.com CNAME .
 leaksdude.com CNAME .
