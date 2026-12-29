@@ -1,16 +1,16 @@
-; Version: 202612282251
+; Version: 202612290457
 ; Title: oisd nsfw_small
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
-; Entries: 35880
-; Last modified: 2026-12-28T22:51:05+0000
+; Entries: 35884
+; Last modified: 2026-12-29T04:57:05+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1798495201 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1798516801 86400 3600 604800 30
  NS localhost.
 0001xhamster.com CNAME .
 *.0001xhamster.com CNAME .
@@ -26170,6 +26170,8 @@ rusvideos.day CNAME .
 *.rusvideos.day CNAME .
 rusvideos.info CNAME .
 *.rusvideos.info CNAME .
+rusvideos.love CNAME .
+*.rusvideos.love CNAME .
 rusvideos.me CNAME .
 *.rusvideos.me CNAME .
 rusvideos.net CNAME .
@@ -35330,6 +35332,8 @@ yadongkorea03.tv CNAME .
 *.yadongkorea03.tv CNAME .
 yaeby.channel CNAME .
 *.yaeby.channel CNAME .
+yaeby.here CNAME .
+*.yaeby.here CNAME .
 yaeby.pro CNAME .
 *.yaeby.pro CNAME .
 yalasex.com CNAME .
