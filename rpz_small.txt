@@ -1,16 +1,16 @@
-; Version: 202612300309
+; Version: 202612300406
 ; Title: oisd small
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
 ; Entries: 142088
-; Last modified: 2026-12-30T03:09:03+0000
+; Last modified: 2026-12-30T04:06:46+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1798599602 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1798603201 86400 3600 604800 30
  NS localhost.
 0-02.net CNAME .
 *.0-02.net CNAME .
@@ -112756,8 +112756,6 @@ stats.us-light-edge.com CNAME .
 *.stats.us-light-edge.com CNAME .
 stats.uscreen.io CNAME .
 *.stats.uscreen.io CNAME .
-stats.validadordepagos.com CNAME .
-*.stats.validadordepagos.com CNAME .
 stats.varrando.com CNAME .
 *.stats.varrando.com CNAME .
 stats.vegevu.fr CNAME .
@@ -126140,6 +126138,8 @@ valianttossczar.com CNAME .
 *.valianttossczar.com CNAME .
 valid-bottom.com CNAME .
 *.valid-bottom.com CNAME .
+validadordepagos.com CNAME .
+*.validadordepagos.com CNAME .
 validate.appsflyer.com CNAME .
 *.validate.appsflyer.com CNAME .
 validclick.com CNAME .
