@@ -1,16 +1,16 @@
-; Version: 202612310812
+; Version: 202612312107
 ; Title: oisd nsfw_small
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
-; Entries: 36242
-; Last modified: 2026-12-31T08:12:50+0000
+; Entries: 36244
+; Last modified: 2026-12-31T21:07:24+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1798704001 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1798747202 86400 3600 604800 30
  NS localhost.
 0001xhamster.com CNAME .
 *.0001xhamster.com CNAME .
@@ -18578,6 +18578,8 @@ manhwaread.com CNAME .
 *.manhwaread.com CNAME .
 manhwashot.lat CNAME .
 *.manhwashot.lat CNAME .
+manhwashox.org CNAME .
+*.manhwashox.org CNAME .
 manhwass.lat CNAME .
 *.manhwass.lat CNAME .
 manhwatoon.me CNAME .
