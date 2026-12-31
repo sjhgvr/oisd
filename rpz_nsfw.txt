@@ -1,16 +1,16 @@
-; Version: 202612311851
+; Version: 202612311920
 ; Title: oisd nsfw
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
-; Entries: 1026142
-; Last modified: 2026-12-31T18:51:00+0000
+; Entries: 1026144
+; Last modified: 2026-12-31T19:20:07+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1798740001 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1798743601 86400 3600 604800 30
  NS localhost.
 0-3353djb.garden CNAME .
 *.0-3353djb.garden CNAME .
@@ -915262,6 +915262,8 @@ v88h.com CNAME .
 *.v88h.com CNAME .
 v8c.xyz CNAME .
 *.v8c.xyz CNAME .
+v8g5omeq9ykr.cn CNAME .
+*.v8g5omeq9ykr.cn CNAME .
 v8gz.cc CNAME .
 *.v8gz.cc CNAME .
 v8pp.com CNAME .
