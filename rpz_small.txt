@@ -1,16 +1,16 @@
-; Version: 202612301907
+; Version: 202612310210
 ; Title: oisd small
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
 ; Entries: 142594
-; Last modified: 2026-12-30T19:07:01+0000
+; Last modified: 2026-12-31T02:10:11+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1798657201 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1798682403 86400 3600 604800 30
  NS localhost.
 0-02.net CNAME .
 *.0-02.net CNAME .
@@ -510,6 +510,8 @@ $TTL 30
 *.10bet.com CNAME .
 10dc04504e.com CNAME .
 *.10dc04504e.com CNAME .
+10e7c46519.com CNAME .
+*.10e7c46519.com CNAME .
 10eni3ogoo.com CNAME .
 *.10eni3ogoo.com CNAME .
 10f8fc8a55.com CNAME .
@@ -4242,8 +4244,6 @@ $TTL 30
 *.6aoodbdx94.com CNAME .
 6aqqzbehy.com CNAME .
 *.6aqqzbehy.com CNAME .
-6b2e6fbd65.10e7c46519.com CNAME .
-*.6b2e6fbd65.10e7c46519.com CNAME .
 6b8emvi3ya.com CNAME .
 *.6b8emvi3ya.com CNAME .
 6b9wbbjf5s.com CNAME .
