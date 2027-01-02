@@ -1,16 +1,16 @@
-; Version: 202701020706
+; Version: 202701020758
 ; Title: oisd big
 ; Description: Block. Don't break.
 ; Syntax: Response Policy Zone
-; Entries: 424992
-; Last modified: 2027-01-02T07:06:31+0000
+; Entries: 424990
+; Last modified: 2027-01-02T07:58:05+0000
 ; Expires: 1 hours
 ; License: https://github.com/sjhgvr/oisd/blob/main/LICENSE
 ; Maintainer: Stephan van Ruth
 ; Homepage: https://oisd.nl
 
 $TTL 30
-@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1798873202 86400 3600 604800 30
+@ IN SOA rpz.oisd.nl. hostmaster.rpz.oisd.nl. 1798876680 86400 3600 604800 30
  NS localhost.
 0-0-2day.vercel.app CNAME .
 *.0-0-2day.vercel.app CNAME .
@@ -232844,8 +232844,6 @@ miav-cse.avlyun.com CNAME .
 *.miav-cse.avlyun.com CNAME .
 miayarus.com CNAME .
 *.miayarus.com CNAME .
-mibd.org CNAME .
-*.mibd.org CNAME .
 mibfseojuajew.online CNAME .
 *.mibfseojuajew.online CNAME .
 mibi.api.xiaomi.com CNAME .
